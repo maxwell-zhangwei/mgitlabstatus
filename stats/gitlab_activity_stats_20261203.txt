@@ -1,0 +1,2180 @@
+
+====================================================================================================
+最近 24 小时用户活动统计（不使用强制别名映射）
+====================================================================================================
+
+用户: jiangding
+  识别: jiangding@moonton.com
+  出现过的名字: jiangding, 丁江(jiang)
+  总提交    : 105 次
+  总新增/删除: +7,602 / -2,829
+  Merge Requests: 13 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 118
+  按项目分布:
+    • msdk/rispari/server/vip                       提交:  95  MR:  8  Commit评论:  0  MR评论:  0 分支:develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench (+7,127 / -2,778)
+      提交记录（按时间倒序）：
+        1. fa8fa607  Merge branch 'v4-channel-m-7172000688-20261119' into 'develop'
+           时间: 2026-12-03T13:23:37.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/fa8fa6074d0a1227d9b94006d4fbb563e8e2bf2a
+           分支: develop
+        2. 6faa0ef1  Merge branch 'v4-channel-m-7172000688-20261119-042-rename-approval-retry' into 'v4-channel-m-7172000688-20261119'
+           时间: 2026-12-03T13:22:40.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/6faa0ef16afce04ac8e49893189693f1e69815f2
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+        3. 9d2d2823  m-7172000688, 定时任务改名配套：cron 操作日志身份断言（req_url=/cronjob/approval-retry）
+           时间: 2026-12-03T21:21:08.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/9d2d2823789aaf8e131492e4717c2f281f92ade9
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+        4. 54e4e197  m-7172000688, estimate 台账回填（定时任务 openidretry 更名 approval_retry（含 dev 部署）：预估 30min / 实际 3min）
+           时间: 2026-12-03T21:19:38.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/54e4e197ea4c8cff5a4aab370d0ee559f73c520a
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+        5. 6a939a5d  m-7172000688, 定时任务 openidretry 更名 approval_retry（覆盖审批导出+通知两条重试）
+           时间: 2026-12-03T21:18:54.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/6a939a5d5e415159f847e543b01164ffd75d77ff
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+        6. 75dd05c9  Merge branch 'v4-channel-m-7172000688-20261119' into 'develop'
+           时间: 2026-12-03T10:03:09.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/75dd05c9b93861c2e2e24fe473776bad666f3ef3
+           分支: develop
+        7. e4a457ba  m-7172000688, 契约补充：11005 排查指引（Project-Id 与登录项目不匹配，实测 1692 正常/4010→11005）
+           时间: 2026-12-03T17:56:11.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/e4a457ba0af95c24f5cc508fe6275e7b10225dc2
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+        8. 20a53ee7  m-7172000688, 契约对齐：callback 鉴权必需 Project-Id（缺失→11004）+ web 最小对接示例
+           时间: 2026-12-03T17:54:09.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/20a53ee7d16973ecce5aab7eb9b5ab5badff7de3
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+        9. dc361f77  m-7172000688, 断点修正：11004=前端漏 Project-Id；实测 token 身份为 leowan→approved（推翻 jiangding→forbidden 推断）
+           时间: 2026-12-03T17:52:20.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/dc361f772c5bb2b6e2347d36ac89a345676f1931
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       10. fe07f017  m-7172000688, 断点：补现场证据（jiangding=申请人+抄送→forbidden，前端旧解析显示「暂未确认」）
+           时间: 2026-12-03T17:51:22.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/fe07f0174a9f994d316aaac2ae40f58853275e33
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       11. de4f73d5  m-7172000688, 断点校正：发布前动作从「唯一 Gamma」扩为 3 项（web 前端 / test·pre·prod 配置 / Gamma）
+           时间: 2026-12-03T17:45:20.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/de4f73d559cb537e7914698261e18cd7c49c946d
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       12. 54b6c447  m-7172000688, 断点：定位 web 前端未同步审批新契约（operator 必填 / operator=null / 旧 302 解析）
+           时间: 2026-12-03T17:43:54.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/54b6c4472fb2568fb889a60c0fae8b77c90b03f1
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       13. f5be1870  m-7172000688, 断点校正：temp_whitelist_paths/max_query_size 非 local 注释不生效（用户拍板，结构差异属预期）
+           时间: 2026-12-03T17:24:09.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/f5be18704a343a06fd9fcb6cd689e3e414162514
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       14. 47132029  m-7172000688, 断点：T-Q118 完成 + deploy 四环境配置对齐（!109-113）；skill 补 P103
+           时间: 2026-12-03T17:21:09.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/471320293f8ef8841ac1cb91938a9d24f567b986
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       15. 984de665  m-7172000688, estimate 台账回填（T-Q118 导出失败通知（代码+单测+e2e+文档四源）：预估 48min / 实际 5min）
+           时间: 2026-12-03T17:13:29.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/984de66546aa6634e13d48d3170d9993ce25f7e5
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       16. 0fd4a58e  m-7172000688, T-Q118 文档四源对齐（推翻「申请人永远不感知导出失败」）
+           时间: 2026-12-03T17:13:11.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/0fd4a58e39944d28fae7a0f7b5ea3db8f39ce312
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       17. a6586bba  m-7172000688, T-Q118 导出失败通知（重试耗尽/终止性 → 预置失败通知）
+           时间: 2026-12-03T17:13:08.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/a6586bba1f1cd9e1f760594dec02aafbb2eb9661
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       18. d057542d  Merge branch 'v4-channel-m-7172000688-20261119' into 'develop'
+           时间: 2026-12-03T09:09:09.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/d057542d9ab6524cbbd25215d00d759a9ae5d5fe
+           分支: develop
+       19. 62522e88  m-7172000688, e2e OPENID_FULL 段对齐 callback JSON 契约（200 + data.result 替代 302）
+           时间: 2026-12-03T17:03:49.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/62522e8881259ac64363045fe85b4718d1f1cbbb
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       20. e66ed19d  m-7172000688, web 页面改 SPA hash 路由（/#/vip/openid_export_result）
+           时间: 2026-12-03T16:56:37.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/e66ed19d255ce220b65a6c3d9d4710b4fb38f5cc
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       21. 393bf907  m-7172000688, estimate 台账回填（callback 改统一信封 JSON（302 移除+proto+单测+e2e+文档）：预估 90min / 实际 52min）
+           时间: 2026-12-03T16:54:26.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/393bf90732678f9c547debcae643b606a33a4d66
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       22. fee130f2  m-7172000688, 文档对齐 callback JSON 契约（09/12/06/web 契约/断点）
+           时间: 2026-12-03T16:53:43.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/fee130f2e9d772658616a5fb46bf694ea24f08e4
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       23. 862bd79c  m-7172000688, 审批 callback 改统一信封 JSON（不再 302）
+           时间: 2026-12-03T16:53:40.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/862bd79ca979fdeefe99b29591c605d97311128d
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       24. 6fa90dfc  m-7172000688, 断点校验：标注 T-Q116 段已失效并校正键名
+           时间: 2026-12-03T16:45:38.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/6fa90dfca987ed07d9e9e8d9bc230a956e9436d1
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       25. e939cdf0  Merge branch 'v4-channel-m-7172000688-20261119' into 'develop'
+           时间: 2026-12-03T08:38:52.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/e939cdf01948e04437df6a170e311c4b9517d306
+           分支: develop
+       26. a142aaf5  m-7172000688, estimate 台账回填（审批邮件告警自诊+QUIT误告修复+callback契约（含对抗/e2e/文档对齐/沉淀）：预估 50min / 实际 46min）
+           时间: 2026-12-03T16:35:37.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/a142aaf5e5be6c618ee739ee1aca31a1774a4240
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       27. 877b696f  m-7172000688, 沉淀陷阱 P101/P102（协议收尾失败误判 + 告警不可自诊）
+           时间: 2026-12-03T16:35:36.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/877b696f803b37aa711ef958f740a86ba0265868
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       28. 149da729  m-7172000688, 文档对齐告警自诊与 QUIT 计成功口径 + 断点更新
+           时间: 2026-12-03T16:34:30.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/149da7290e4bd463f375dccac677aaf976c78c80
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       29. 75f72a51  m-7172000688, 补 SMTP 对抗用例（QUIT 放宽边界验证）
+           时间: 2026-12-03T16:33:22.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/75f72a51325529f86aa2122b6943fb8244175355
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       30. d379013f  m-7172000688, estimate 台账回填（审批邮件告警自诊+QUIT误告修复+callback web契约文档：预估 50min / 实际 28min）
+           时间: 2026-12-03T16:28:15.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/d379013fd1ade53f9244bdcc2575b23f6e36c2d6
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       31. 9a391cf3  m-7172000688, 审批邮件告警带真实错误 + QUIT 失败不再判为发送失败
+           时间: 2026-12-03T16:27:50.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/9a391cf3dca9bc87fecb0f686788457afec53c13
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       32. 22def098  m-7172000688, 新增审批 callback web 接入契约（openid-approval）
+           时间: 2026-12-03T16:27:47.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/22def098ef41c315f4cb97dec8197d68c69e0160
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       33. 01f45bbe  m-7172000688, 建卡 T-Q118：OpenID 导出失败通知邮件
+           时间: 2026-12-03T16:12:27.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/01f45bbe839727597f36787203008f16dfb6a81e
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       34. 39ca0eb5  m-7172000688, estimate 台账回填（T-Q117 审批邮件批量单封（共享链接+登录身份反查）：预估 115min / 实际 45min）
+           时间: 2026-12-03T16:09:54.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/39ca0eb57a2323ea84bff1cefb46387b75be8e4e
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       35. 8b251a45  m-7172000688, Merge branch 'v4-channel-m-7172000688-20261119-040-approval-batch-mail' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T16:08:52.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/8b251a456d3cb1196b4081a8b61ab36f648d758d
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       36. 07f31b29  m-7172000688, T-Q117 收口：任务卡 done + 断点 + 看板
+           时间: 2026-12-03T16:08:04.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/07f31b29dc7c1a972e6041dfd007f7d9197a8c1a
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       37. a20819c8  m-7172000688, T-Q117 ②：handler 放开 operator 必填 + proto/swagger/契约/文档对齐 + e2e 批量链接用例
+           时间: 2026-12-03T16:07:44.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/a20819c8c5de513d2811c96cea1e1fd92deedfd5
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       38. fc339f2e  m-7172000688, T-Q117 ①：[atomic] 审批邮件批量单封（共享链接+登录身份反查+单封投递）
+           时间: 2026-12-03T16:06:30.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/fc339f2e0814719d52d431ee38846c1691082ade
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       39. 5615801b  m-7172000688, 建卡 T-Q117：审批申请邮件批量单封（多人一次发送 + 抄送人无审批权）
+           时间: 2026-12-03T16:00:31.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/5615801b812f4ece74db6999c548fdc8246782b2
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       40. 4c13b990  m-7172000688, [lite] 注释：link_ttl_seconds 补作用范围（仅审批邮件按钮链接 exp，不作用于 return_url/portal_url）
+           时间: 2026-12-03T15:51:42.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/4c13b990a09772c1f985a8bd6b4e08d4d5c14663
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       41. 43ed1dc9  m-7172000688, [lite] 文档/注释对齐：12 文档 approval 配置示例改 forward_url、isHTTPURL 注释修正
+           时间: 2026-12-03T15:44:40.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/43ed1dc9e2d8cabaf67b89b34184a33244a12b5c
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       42. e5c0e8df  m-7172000688, [lite] link_ttl_seconds 生效性测试 + 注释对齐（约束链接 exp，非 forward_url 本身）
+           时间: 2026-12-03T15:39:27.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/e5c0e8df957f3b45dc212e7ee1f835bf32b50008
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       43. 41e576d4  m-7172000688, [lite] 耗时台账回填：approval forward_url（实际 4min）
+           时间: 2026-12-03T15:38:04.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/41e576d48a5c795531d645358403fb01478a6b2d
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       44. a571534c  m-7172000688, approval 配置 base_url+api_path 合并为 forward_url（web 登录承载页）
+           时间: 2026-12-03T15:37:40.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/a571534c9ccbcf61872bb967e368f07b9e925683
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       45. d4246934  Merge branch 'v4-channel-m-7172000688-20261119' into 'develop'
+           时间: 2026-12-03T07:24:33.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/d42469340298621a5b42e69bf4894b02f51814a6
+           分支: develop
+       46. b886a920  m-7172000688, 审批 callback 结果页改 302→return_url（web 实现），删除服务端 go:embed 渲染与 OSS 签名；契约补 curl/响应 demo
+           时间: 2026-12-03T15:17:09.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/b886a9205690277490398107b5538db492805e32
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       47. 9aca194f  Merge branch 'v4-channel-m-7172000688-20261119' into 'develop'
+           时间: 2026-12-03T05:30:26.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/9aca194ff0a30226f631903805720acc793ccae8
+           分支: develop
+       48. df628d6c  Merge branch 'v4-channel-m-7172000688-20261119-038-cleanup-files' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T13:27:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/df628d6c68f5f2ca2624d1105275ac48d50460a6
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       49. 7d67d0cb  m-7172000688, [lite] 注释：retention_days 补具体示例（今天 2026-12-03 → 删 11-02 及更早，保留 11-03~12-03）
+           时间: 2026-12-03T13:27:10.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/7d67d0cb47be3e15a9f65e8a5b9dbebe40463e39
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       50. c8b7ab04  Merge branch 'v4-channel-m-7172000688-20261119-038-cleanup-files' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T13:25:52.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/c8b7ab043f8a52c43c186d05d18b6ab7ac7e7603
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       51. bb358e51  m-7172000688, 断点：记录 deploy 4 个 v4 配置 MR（109-112）与剩余 CronJob/PVC 缺口
+           时间: 2026-12-03T13:25:46.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/bb358e5117a8b6f820ddecc5b90675dac02b9e49
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       52. e2a05b87  Merge branch 'v4-channel-m-7172000688-20261119-038-cleanup-files' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T13:22:12.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/e2a05b87f6247141c6582f8ea824dd0c9878e139
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       53. 231951cc  m-7172000688, 断点：T-Q111 验证计数更新 + 本地/deploy-dev 配置对齐核对
+           时间: 2026-12-03T13:22:06.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/231951cc73a5b0032a87c903e89019b8c3949d20
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       54. 0d445468  Merge branch 'v4-channel-m-7172000688-20261119-038-cleanup-files' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T13:20:22.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/0d44546823ee671f1056fd2ca02c420a94e7aeba
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       55. 33108a8b  m-7172000688, 断点：deploy test/pre/prod 仍为 v3 配置，发布时整段带 v4 + filecleanup CronJob
+           时间: 2026-12-03T13:20:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/33108a8bac0cd7bf1fece1b5def604f20cdc76e0
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       56. bb25e308  Merge branch 'v4-channel-m-7172000688-20261119-038-cleanup-files' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T13:19:14.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/bb25e3088d19c4ef718541043142583a88358b10
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       57. 236b2b9a  m-7172000688, estimate 台账回填（T-Q111 保留天数配置化（禁魔法值）+ 任务卡 note 修正：预估 30min / 实际 10min）
+           时间: 2026-12-03T13:19:09.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/236b2b9a37a80ff0eb8a9361b290723dd3bd997a
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       58. 2455fc09  Merge branch 'v4-channel-m-7172000688-20261119-038-cleanup-files' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T13:18:23.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/2455fc09afb0a94bb7b3649474f01b362651082e
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       59. b12abda0  m-7172000688, T-Q111 保留天数配置化（禁魔法值）：storage_file.retention_days + 优先级解析
+           时间: 2026-12-03T13:18:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/b12abda03f9745f12dded2d2acd9a914706e6027
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       60. 45e1a9a6  Merge branch 'v4-channel-m-7172000688-20261119-038-cleanup-files' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T13:15:18.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/45e1a9a6ec08087e25f7a490c3be3298c42f3136
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       61. dc1ff93a  m-7172000688, estimate 台账回填（T-Q111 复验 + e2e 本地入口工具化（可发现性）：预估 5min / 实际 12min）
+           时间: 2026-12-03T13:15:13.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/dc1ff93abcdd816401baeeba0130cc4aec4d22ad
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       62. 5bf440e7  m-7172000688, 沉淀：e2e-local 入口可发现性（Makefile + CLAUDE.md）——工具已存在却被手工重复 3 次
+           时间: 2026-12-03T13:15:07.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/5bf440e7fe01facbbaa27b8edbad0707f9878717
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       63. a53b205d  Merge branch 'v4-channel-m-7172000688-20261119' into 'develop'
+           时间: 2026-12-03T05:13:27.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/a53b205dbaec23a440a46f4e6a7243ee1308e277
+           分支: develop
+       64. 669d6fa5  Merge branch 'v4-channel-m-7172000688-20261119-038-cleanup-files' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T13:10:48.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/669d6fa56deabc4b0201b4b7abd2bcbcb7b9766d
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       65. 6e27b234  m-7172000688, estimate 台账回填（T-Q111 定时清理导出 CSV 产物（30 天）+ deploy 配置对齐/CronJob：预估 100min / 实际 5min）
+           时间: 2026-12-03T13:10:39.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/6e27b234d4899ccbd53ab03fb54bb3d04cdb3acd
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       66. cf2499df  m-7172000688, 断点回填：T-Q111 已合入集成分支（ae3eb75f）+ deploy MR 待合
+           时间: 2026-12-03T13:10:35.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/cf2499dfaf63268b466882ea49c1572cabdafa67
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       67. ae3eb75f  Merge branch 'v4-channel-m-7172000688-20261119-038-cleanup-files' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T13:10:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/ae3eb75fd676d1d3543cef67ac816a572b4dc00a
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       68. 5cc0b6e3  m-7172000688, T-Q111 定时清理导出 CSV 产物（30 天）+ e2e/文档/部署接线
+           时间: 2026-12-03T13:10:07.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/5cc0b6e3a8279e9f2ae3f80b4ee67acd70eb0fc5
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       69. 6ea5a58a  Merge branch 'v4-channel-m-7172000688-20261119' into 'develop'
+           时间: 2026-12-03T05:03:35.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/6ea5a58ae9307ee3017ac90b674b515d75ed4fb6
+           分支: develop
+       70. 8240f8e3  Merge branch 'v4-channel-m-7172000688-20261119-037-approval-result-server' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T12:10:16.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/8240f8e3187746bf0808ad8d68fe8c7fbc0b805e
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       71. cb5b4658  m-7172000688, 断点：标注 OSS 托管结果页段部分作废（T-Q116 取代）
+           时间: 2026-12-03T12:10:11.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/cb5b46580402e786d9e4372a9e417f12045d449c
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       72. c9970234  Merge branch 'v4-channel-m-7172000688-20261119-037-approval-result-server' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T12:09:26.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/c9970234920fe534ba06531b68b16f23937cca10
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       73. 7aaa00f6  m-7172000688, SKILL description 指向 P100
+           时间: 2026-12-03T12:09:18.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/7aaa00f6e2ba708c3012858fb42e354100dbdfde
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       74. 63afa039  m-7172000688, T-Q116 收口：proto/handler 注释对齐（200 直出）+ 重生成 pb.go/swagger + 沉淀 P100（hertz c.String 覆盖 Content-Type）、P96 第二次实证
+           时间: 2026-12-03T12:09:12.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/63afa0391f217b7f26868b79265863695ad682af
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       75. c91d0643  m-7172000688, estimate 台账回填（T-Q116 审批结果页服务端直出（规避 OSS 强制下载）+ 参数 XSS 防护 + 合并集成分支：预估 40min / 实际 40min）
+           时间: 2026-12-03T12:08:30.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/c91d0643e16bc5c18ac2bf3eab5b3b90f7bf8f24
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       76. 9c2e6e07  Merge branch 'v4-channel-m-7172000688-20261119-037-approval-result-server' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T12:07:13.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/9c2e6e07c384c71943bfb5bc7ef1ca782adc3d55
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       77. fd1a0418  m-7172000688, 断点回填：T-Q116 已合入集成分支（7ff571f4）
+           时间: 2026-12-03T12:07:08.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/fd1a04182b23948bf4d1f2364132082bcd6a6cbf
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       78. 7ff571f4  Merge branch 'v4-channel-m-7172000688-20261119-037-approval-result-server' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T12:06:45.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/7ff571f47de4a4a1f5bb50cd65e6621d1d682d8d
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       79. ce2da9d9  m-7172000688, T-Q116 审批结果页服务端直出（规避 OSS 强制下载）+ 参数 XSS 防护（白名单+JSON转义+textContent）
+           时间: 2026-12-03T12:06:25.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/ce2da9d9b2f4df8767e5263dc955743ccfcfab8e
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       80. b05a6e5b  m-7172000688, e2e 补齐全流程分支：结果页 9 态渲染 + expired/notfound/conflict
+           时间: 2026-12-03T11:32:38.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/b05a6e5b4fcc01136549de305b76cc605dae4e7a
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       81. 974c0f31  m-7172000688, estimate 台账回填（审批 callback 登录态+邮箱归属校验（防邮箱扫描/转发）+ 完整导出邮件流程实测：预估 130min / 实际 35min）
+           时间: 2026-12-03T11:28:47.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/974c0f31e65c2a69a67afa63d1c9aa3056473c61
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       82. bffb844b  m-7172000688, 审批 callback 登录态+邮箱归属校验（防邮箱扫描/转发滥用）
+           时间: 2026-12-03T11:28:08.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/bffb844bde24d1d9f19ab307a37fd2725a141429
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       83. 392e31db  m-7172000688, approval.result_url 支持 OSS 对象路径：按 result_url_ttl_seconds 动态签名 + fragment 传参
+           时间: 2026-12-03T11:16:33.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/392e31db406a9f48e29a845b1d49e860d8b74da5
+           分支: develop, v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-037-approval-result-server, v4-channel-m-7172000688-20261119-038-cleanup-files, v4-channel-m-7172000688-20261119-039-callback-return-url, v4-channel-m-7172000688-20261119-040-approval-batch-mail, v4-channel-m-7172000688-20261119-041-export-fail-notify, v4-channel-m-7172000688-20261119-042-rename-approval-retry, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       84. 4bc8eebf  m-7172000688, 断点：T-Q104 压测收口 + 反向合并门禁前缀漏检修复（2026-12-03）
+           时间: 2026-12-03T22:45:05.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/4bc8eebf59163d3e8a75fb7a7cf233677bfefaf7
+           分支: v4-channel-m-7172000688-20261119
+       85. 9e5b8c44  m-7172000688, Merge branch 'v4-channel-m-7172000688-20261119-043-tq104-ck-bench' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T22:43:37.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/9e5b8c449761987cd4a98ad0495a2661d03569a4
+           分支: v4-channel-m-7172000688-20261119
+       86. d7ccb359  m-7172000688, [lite] 修复反向合并门禁漏检：merge commit 的 m-<需求号>, 前缀改为可选匹配
+           时间: 2026-12-03T22:43:22.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/d7ccb3597b6dbaf31d0e643b617cab80ed324bb9
+           分支: v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       87. 2c2e3660  m-7172000688, 决策 D-132：approval_retry 节拍分环境（dev 每分钟 / 非 dev 每小时整点）
+           时间: 2026-12-03T22:39:58.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/2c2e3660c02896456a770763970b22fba4a0876d
+           分支: v4-channel-m-7172000688-20261119
+       88. 324856ba  Merge branch 'v4-channel-m-7172000688-20261119-043-tq104-ck-bench' into v4-channel-m-7172000688-20261119
+           时间: 2026-12-03T22:38:57.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/324856ba2a30a9a1d15476c0b51e0fdd663ad68a
+           分支: v4-channel-m-7172000688-20261119
+       89. 2cee763e  m-7172000688, [lite] T-Q104 看板 CK 压测报告与原始数据（A/B 方案量化）
+           时间: 2026-12-03T22:38:35.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/2cee763e9c8b3c78fb6b568191c8603354b8638e
+           分支: v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       90. 78ad69bd  m-7172000688, estimate 台账回填（dev 定时任务生效核实 + 06/T-Q94 文档漂移对齐 + T-Q119 立卡搁置：预估 25min / 实际 53min）
+           时间: 2026-12-03T22:34:10.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/78ad69bd58aa7ba75d8876054289f72b77bbec87
+           分支: v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       91. 3eb8f406  m-7172000688, T-Q119 立卡搁置：导出抢占后崩溃卡死兜底（generating 无超时回收）
+           时间: 2026-12-03T22:30:10.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/3eb8f406deea5a54f7c5105b60ce9feadb24b2f2
+           分支: v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       92. f31697a5  m-7172000688, 文档漂移修复：T-Q94 任务卡导出扫描条件对齐实现（无 40 态）
+           时间: 2026-12-03T22:20:32.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/f31697a5da802847af5ec0e6c393695b8b6d9df4
+           分支: v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       93. a6fbe6f8  m-7172000688, 断点：dev 集群未应用新 CronJob 的核实结论（deploy 仓已齐/证据/待平台发布）
+           时间: 2026-12-03T22:18:11.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/a6fbe6f8164f042596a6abbcfa6279410350c925
+           分支: v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       94. 8c5acc43  m-7172000688, 文档口径对齐：06 §3.3/§6.4 扫描节拍与并发防护描述对齐实现
+           时间: 2026-12-03T22:18:08.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/8c5acc43be35790b272cb0412ba1c1e2b7025db8
+           分支: v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+       95. 3e8958d5  m-7172000688, 断点：定时任务 approval_retry 更名合入 + dev 镜像/旧 CronJob 待办
+           时间: 2026-12-03T21:23:48.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/3e8958d5c1e865a6384b6a204c9f9871ad60533c
+           分支: v4-channel-m-7172000688-20261119, v4-channel-m-7172000688-20261119-043-tq104-ck-bench
+      MR记录（按时间倒序）：
+        1. MR#66 m-7172000688, 定时任务 openidretry 更名 approval_retry（覆盖审批导出+通知两条重试）
+           时间: 2026-12-03T13:23:26.836Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/merge_requests/66
+        2. MR#65 m-7172000688, 定时任务 openidretry 更名 approval_retry（覆盖审批导出+通知两条重试）
+           时间: 2026-12-03T13:19:02.669Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/merge_requests/65
+        3. MR#64 m-7172000688, T-Q118 导出失败通知（重试耗尽/终止性 → 预置失败通知）
+           时间: 2026-12-03T09:48:50.625Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/merge_requests/64
+        4. MR#63 m-7172000688, 断点校验：标注 T-Q116 段已失效并校正键名
+           时间: 2026-12-03T09:08:40.298Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/merge_requests/63
+        5. MR#62 m-7172000688, approval 配置 base_url+api_path 合并为 forward_url（web 登录承载页）
+           时间: 2026-12-03T08:38:26.522Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/merge_requests/62
+        6. MR#61 m-7172000688, 审批 callback 结果页改 302→return_url（web 实现），删除服务端 go:embed 渲染与 OSS 签名；契约补 curl/响应 demo
+           时间: 2026-12-03T07:23:45.623Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/merge_requests/61
+        7. MR#60 m-7172000688, 沉淀：e2e-local 入口可发现性（Makefile + CLAUDE.md）——工具已存在却被手工重复 3 次
+           时间: 2026-12-03T05:17:07.863Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/merge_requests/60
+        8. MR#59 m-7172000688, T-Q111 定时清理导出 CSV 产物（30 天）+ e2e/文档/部署接线
+           时间: 2026-12-03T05:12:51.424Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/merge_requests/59
+    • msdk/rispari/server/im-logic                  提交:   5  MR:  4  Commit评论:  0  MR评论:  0 分支:develop, event-add-source-20261203, master, pre, test (+28 / -5)
+      提交记录（按时间倒序）：
+        1. b36a2fd6  Merge branch 'event-add-source-20261203' into 'develop'
+           时间: 2026-12-03T08:06:27.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/b36a2fd664a3ee44f88fa086e59b0387a0a9565f
+           分支: develop
+        2. a28f8ead  feat(report-event): 新增 event_source 字段并固定服务端来源为 3
+           时间: 2026-12-03T15:43:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/a28f8ead0711aa58c5672bd6ffbc6578d42a67fd
+           分支: develop, event-add-source-20261203, master, pre, test
+        3. 0e6d3309  Merge branch 'event-add-source-20261203' into 'master'
+           时间: 2026-12-03T08:16:15.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/0e6d330978f984e864c0d67692da37f28e4ec2f9
+           分支: master
+        4. 029cf3eb  Merge branch 'event-add-source-20261203' into 'pre'
+           时间: 2026-12-03T08:07:22.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/029cf3eb74f64765d2780cd8dc2be088d16cf6d9
+           分支: pre
+        5. 00add0f7  Merge branch 'event-add-source-20261203' into 'test'
+           时间: 2026-12-03T08:06:47.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/00add0f766d34ac40f93510a8dc13b0cf030a459
+           分支: test
+      MR记录（按时间倒序）：
+        1. MR#1118 Event add source 20261203
+           时间: 2026-12-03T08:07:13.444Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1118
+        2. MR#1117 Event add source 20261203
+           时间: 2026-12-03T08:06:42.008Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1117
+        3. MR#1116 Event add source 20261203
+           时间: 2026-12-03T08:06:12.818Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1116
+        4. MR#1115 feat(report-event): 新增 event_source 字段并固定服务端来源为 3
+           时间: 2026-12-03T07:57:29.874Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1115
+    • msdk/rispari/server/docs                      提交:   3  MR:  1  Commit评论:  0  MR评论:  0 分支:event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master (+302 / -17)
+      提交记录（按时间倒序）：
+        1. 868b95f1  chore(BASE-M3-GC-EVENT-SOURCE-CONTRACT): 门禁复跑制品与基线既有缺陷记录
+           时间: 2026-12-03T16:25:45.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/868b95f1b464a97af775ecccf18c3915d43b05eb
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+        2. 7dbe588f  feat(BASE-M3-GC-EVENT-SOURCE-CONTRACT): 上报协议新增 event_source 事件来源字段
+           时间: 2026-12-03T16:24:44.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/7dbe588f00b452230af0450f84aec898dc938e99
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+        3. 0847244f  Merge branch 'event-add-source-20261203' into 'master'
+           时间: 2026-12-03T08:42:45.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/0847244ffebf56ffa90525b211ff111cfa6d0d87
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+      MR记录（按时间倒序）：
+        1. MR#1077 Event add source 20261203
+           时间: 2026-12-03T08:22:54.070Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/merge_requests/1077
+    • msdk/publish_tools/msdk-code-review           提交:   2  MR:  0  Commit评论:  0  MR评论:  0 分支:v2-refactor-20261120, v2-refactor-20261120-local-verification (+145 / -29)
+      提交记录（按时间倒序）：
+        1. 0cf49267  docs(v2): 补齐 5.4 手工截图证据（1440 light）
+           时间: 2026-12-03T12:06:16.000+08:00
+           链接: http://lf.git.oa.mt/msdk/publish_tools/msdk-code-review/-/commit/0cf492679ab641e7ffc189afc7c7fbf478c63fff
+           分支: v2-refactor-20261120, v2-refactor-20261120-local-verification
+        2. c72897a5  fix(v2status): 链接文字对比度达标（--link 解耦 + 回归测试）
+           时间: 2026-12-03T11:03:10.000+08:00
+           链接: http://lf.git.oa.mt/msdk/publish_tools/msdk-code-review/-/commit/c72897a5d39dd217bdf86d1de39465f1c181ad15
+           分支: v2-refactor-20261120, v2-refactor-20261120-local-verification
+
+用户: 李铭骏(Mingjun)
+  识别: mingjunli@moonton.com
+  出现过的名字: mingjunli, 李铭骏(Mingjun)
+  总提交    : 93 次
+  总新增/删除: +7,078 / -2,520
+  Merge Requests: 16 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 109
+  按项目分布:
+    • msdk/rispari/server/im-logic                  提交:  36  MR:  8  Commit评论:  0  MR评论:  0 分支:develop, event-add-source-20261203, feature/IL-REQ-H309-CUSTOM-DATA, feature/IL-REQ-NETWORK-TYPE-OVERWRITE, feature/faq-ticket-1126, fix/IL-FAQ-1126-RICH-LINK-QUOTE, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test (+2,239 / -485)
+      提交记录（按时间倒序）：
+        1. dbaf2a65  Merge branch 'feature/faq-ticket-1126' into 'develop'
+           时间: 2026-12-03T09:36:14.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/dbaf2a6540efdd91fb06f227b5cd5fb53c38ed55
+           分支: develop
+        2. 7ca816e5  Merge branch 'fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126' into 'feature/faq-ticket-1126'
+           时间: 2026-12-03T09:35:03.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/7ca816e56147a2e757d32935de8688d07d214f55
+           分支: develop, feature/faq-ticket-1126, master, pre, test
+        3. 8d74714d  docs(IL-FIX-M3-BOT-SENDER-IDENTITY): 精简 evidence（去过程叙事、收敛评审适用说明）
+           时间: 2026-12-03T17:34:24.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/8d74714dd4b85be4d77b81b8a167b1f217ab07fc
+           分支: develop, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+        4. 7431d79e  docs(IL-FIX-M3-BOT-SENDER-IDENTITY): faq-ticket-1126 基座证据与门禁制品
+           时间: 2026-12-03T17:30:40.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/7431d79ea192c4f0b81b501c5372faee25c1118f
+           分支: develop, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+        5. 3b02c6ee  fix(IL-FIX-M3-BOT-SENDER-IDENTITY): BOT 发送方标识收敛为单一常量
+           时间: 2026-12-03T17:27:53.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/3b02c6ee1875860a50035fd56320c25c3711f50c
+           分支: develop, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+        6. aabd6a6a  Merge branch 'feature/IL-REQ-NETWORK-TYPE-OVERWRITE' into 'feature/faq-ticket-1126'
+           时间: 2026-12-03T09:18:16.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/aabd6a6a5f03a4a93ce0cc29132730eebe3ac21a
+           分支: develop, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+        7. 8bec20c4  Merge branch 'feature/IL-REQ-H309-CUSTOM-DATA' into 'feature/faq-ticket-1126'
+           时间: 2026-12-03T09:17:47.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/8bec20c411e123ab675be9c4b16272982581e78c
+           分支: develop, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+        8. 43bee2ec  chore(evidence): H309 终版门禁制品 g2-focus PASS (IL-REQ-H309-CUSTOM-DATA)
+           时间: 2026-12-03T17:04:02.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/43bee2ec556c6ef1510e96850a8fef753cdbcb99
+           分支: develop, feature/IL-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+        9. c572df94  docs(IL-REQ-H309-CUSTOM-DATA): 处置评审建议——注释出处收敛与契约同步记录 (IL-REQ-H309-CUSTOM-DATA)
+           时间: 2026-12-03T17:02:47.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/c572df94b1f1365bb7a158d1ee747b655f30d945
+           分支: develop, feature/IL-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       10. 7ca7aa6c  chore(IL-REQ-NETWORK-TYPE-OVERWRITE): 门禁复跑制品（锚定 b2804a89）
+           时间: 2026-12-03T17:01:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/7ca7aa6c1fbce1ac3915aedffd58cd15ab20e13e
+           分支: develop, feature/IL-REQ-NETWORK-TYPE-OVERWRITE, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       11. b2804a89  refactor(IL-REQ-NETWORK-TYPE-OVERWRITE): 评审 S-1 改用 colUpdatedAt 常量
+           时间: 2026-12-03T16:59:31.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/b2804a89715c9e06ee80ccf54e574ea2ba331477
+           分支: develop, feature/IL-REQ-NETWORK-TYPE-OVERWRITE, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       12. e9790ccc  chore(evidence): H309 门禁制品 g2-focus PASS (IL-REQ-H309-CUSTOM-DATA)
+           时间: 2026-12-03T16:55:32.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/e9790ccc0a121c233d3e38b445df76dd9447619e
+           分支: develop, feature/IL-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       13. 38cdd3c4  refactor(ticketquery): 调整详情报文字段排版并落 H309 交付判据 (IL-REQ-H309-CUSTOM-DATA)
+           时间: 2026-12-03T16:52:55.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/38cdd3c4e8328623c99cd0d3308642a0d8fb6c6d
+           分支: develop, feature/IL-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       14. dcddcafa  chore(IL-REQ-NETWORK-TYPE-OVERWRITE): 门禁制品与 selection records
+           时间: 2026-12-03T16:49:57.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/dcddcafa3db041ddc5a9da361182d7932e714580
+           分支: develop, feature/IL-REQ-NETWORK-TYPE-OVERWRITE, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       15. c24254a9  feat(IL-REQ-NETWORK-TYPE-OVERWRITE): H101 打开时非空覆盖 ticket.network_type
+           时间: 2026-12-03T16:46:10.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/c24254a921807d51e68caab72fd79542cfd3cd12
+           分支: develop, feature/IL-REQ-NETWORK-TYPE-OVERWRITE, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       16. c5550d4d  test(ticketquery): 覆盖 custom_data 详情读链路与契约用例 (IL-REQ-H309-CUSTOM-DATA)
+           时间: 2026-12-03T16:38:36.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/c5550d4de4a268b47a0b7739ddc97314f9f81bed
+           分支: develop, feature/IL-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       17. a5e94f1a  chore(contracts): 同步 logic 契约 custom_data=40 生成物与 RPC fixture (IL-REQ-H309-CUSTOM-DATA)
+           时间: 2026-12-03T16:38:36.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/a5e94f1aa839c0b5725708bedb311b3874badf87
+           分支: develop, feature/IL-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       18. 20ad5b39  feat(ticketquery): 详情读链路透出 TICKET.custom_data (IL-REQ-H309-CUSTOM-DATA)
+           时间: 2026-12-03T16:38:35.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/20ad5b3936d74c5be721f1ff4e80042b57c3414e
+           分支: develop, feature/IL-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       19. 0e469f23  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T07:21:49.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/0e469f23645a1b607d5d80d56a7b319bb22c2ccf
+           分支: develop, event-add-source-20261203, master, pre, test
+       20. 6b31d06a  Merge branch 'feature/faq-ticket-1126' into 'develop'
+           时间: 2026-12-03T03:23:17.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/6b31d06aded75be8395adf32b70c5a7cd2c7c669
+           分支: develop
+       21. a131ceb5  Merge branch 'fix/IL-FAQ-1126-RICH-LINK-QUOTE' into 'feature/faq-ticket-1126'
+           时间: 2026-12-03T03:22:40.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/a131ceb5dd91b35c5cae3bbbc0dc612e39a25954
+           分支: develop, event-add-source-20261203, feature/IL-REQ-H309-CUSTOM-DATA, feature/IL-REQ-NETWORK-TYPE-OVERWRITE, feature/faq-ticket-1126, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       22. c6df8a64  docs(IL-FAQ-1126-RICH-LINK-QUOTE): 评审 S-1 修正 richTextDraft 注释
+           时间: 2026-12-03T11:21:15.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/c6df8a641de395fe84651f04b27595066e06239f
+           分支: develop, event-add-source-20261203, feature/IL-REQ-H309-CUSTOM-DATA, feature/IL-REQ-NETWORK-TYPE-OVERWRITE, feature/faq-ticket-1126, fix/IL-FAQ-1126-RICH-LINK-QUOTE, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       23. ca161d3a  fix(IL-FAQ-1126-RICH-LINK-QUOTE): 书名号/引号随链接可点击
+           时间: 2026-12-03T11:18:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/ca161d3a62cfcac2e76a8e31a3190256bb2629a1
+           分支: develop, event-add-source-20261203, feature/IL-REQ-H309-CUSTOM-DATA, feature/IL-REQ-NETWORK-TYPE-OVERWRITE, feature/faq-ticket-1126, fix/IL-FAQ-1126-RICH-LINK-QUOTE, fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id-faq1126, master, pre, test
+       24. c5d5861c  docs(IL-FIX-M3-BOT-SENDER-IDENTITY): 复派门禁制品与 rebase 适配记录
+           时间: 2026-12-03T17:07:09.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/c5d5861cc9df218307109b90822eef1dd693344f
+           分支: fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id
+       25. d14352a2  fix(IL-FIX-M3-BOT-SENDER-IDENTITY): 同步 rebase 后新增的入口幂等查询引用
+           时间: 2026-12-03T17:05:14.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/d14352a24f70f19e7b383e6762757d101d661198
+           分支: fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id
+       26. 257623fb  docs(IL-FIX-M3-BOT-SENDER-IDENTITY): 二次 rebase 后门禁复跑制品
+           时间: 2026-12-03T17:02:43.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/257623fbecffbc9a2b3521d1c6c4077fa48886ba
+           分支: fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id
+       27. a041c74b  docs(IL-FIX-M3-BOT-SENDER-IDENTITY): 登记阶段上下文与证据导航
+           时间: 2026-12-03T17:02:42.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/a041c74b0c92081696793f36d3209504646b0af3
+           分支: fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id
+       28. 3e0ee617  docs(IL-FIX-M3-BOT-SENDER-IDENTITY): 落盘评审报告与 rebase 后门禁制品
+           时间: 2026-12-03T17:02:28.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/3e0ee61744871616485737cd7e450e60088a45f6
+           分支: fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id
+       29. b4663929  test(IL-FIX-M3-BOT-SENDER-IDENTITY): 补 default 落点与入口身份断言
+           时间: 2026-12-03T17:02:28.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/b4663929acdeaa2daa9d845bfe35e43dd3530943
+           分支: fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id
+       30. 6682b2f8  docs(IL-FIX-M3-BOT-SENDER-IDENTITY): 落盘门禁制品与执行记录
+           时间: 2026-12-03T17:02:28.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/6682b2f869fb7326253b379b3344bcd1c95025d6
+           分支: fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id
+       31. b9ed3ba3  fix(IL-FIX-M3-BOT-SENDER-IDENTITY): BOT 发送方标识收敛为单一常量
+           时间: 2026-12-03T17:02:28.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/b9ed3ba33fbb9355ee759c5c5b9d8908d2e19919
+           分支: fix/IL-FIX-M3-BOT-SENDER-IDENTITY-bot-sender-id
+       32. 1db2eba4  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T10:06:09.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/1db2eba401ec89cd5fca297a92053f58ba5ad06b
+           分支: master
+       33. f0e463b4  Merge branch 'feature/faq-ticket-1126' into 'pre'
+           时间: 2026-12-03T09:37:01.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/f0e463b4180f0607397a9214f1384d90ab08bc90
+           分支: pre
+       34. 6216a005  Merge branch 'feature/faq-ticket-1126' into 'pre'
+           时间: 2026-12-03T03:24:32.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/6216a005feaf7b18bbd4f9db2513fdebe69ceeae
+           分支: pre
+       35. 9a613c59  Merge branch 'feature/faq-ticket-1126' into 'test'
+           时间: 2026-12-03T09:36:36.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/9a613c591fa6f2f57d5df1d0b278ff6c7eb8c55b
+           分支: test
+       36. 1399e61d  Merge branch 'feature/faq-ticket-1126' into 'test'
+           时间: 2026-12-03T03:24:09.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/1399e61dff0326bda7897e52ff78dd6e67090184
+           分支: test
+      MR记录（按时间倒序）：
+        1. MR#1126 IL-REQ-H309-CUSTOM-DATA
+           时间: 2026-12-03T09:37:18.079Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1126
+        2. MR#1125 IL-REQ-H309-CUSTOM-DATA
+           时间: 2026-12-03T09:36:55.212Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1125
+        3. MR#1124 IL-REQ-H309-CUSTOM-DATA
+           时间: 2026-12-03T09:36:30.712Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1124
+        4. MR#1123 IL-REQ-H309-CUSTOM-DATA
+           时间: 2026-12-03T09:36:06.364Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1123
+        5. MR#1119 feat(IL-REQ-NETWORK-TYPE-OVERWRITE): H101 打开时非空覆盖 ticket.network_type
+           时间: 2026-12-03T08:50:17.164Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1119
+        6. MR#1114 fix(IL-FAQ-1126-RICH-LINK-QUOTE): 书名号/引号随链接可点击
+           时间: 2026-12-03T03:24:28.337Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1114
+        7. MR#1113 fix(IL-FAQ-1126-RICH-LINK-QUOTE): 书名号/引号随链接可点击
+           时间: 2026-12-03T03:24:05.958Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1113
+        8. MR#1112 fix(IL-FAQ-1126-RICH-LINK-QUOTE): 书名号/引号随链接可点击
+           时间: 2026-12-03T03:23:07.800Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1112
+    • msdk/rispari/server/docs                      提交:  27  MR:  1  Commit评论:  0  MR评论:  0 分支:event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-H309-CUSTOM-DATA-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master (+2,873 / -1,030)
+      提交记录（按时间倒序）：
+        1. eeb12d5a  Merge branch 'feature/DOCS-REQ-H309-CUSTOM-DATA-contract' into 'master'
+           时间: 2026-12-03T08:00:07.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/eeb12d5a7976f23287d01f4e1e8f52e4074317d7
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+        2. cb54710a  chore(DOCS-REQ-H309-CUSTOM-DATA): 证据锚点陈述与 precheck 制品对齐
+           时间: 2026-12-03T15:22:03.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/cb54710a76fdbf5ebe94a58b6c9b7d821bdc225c
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-H309-CUSTOM-DATA-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+        3. 87032788  chore(DOCS-REQ-H309-CUSTOM-DATA): precheck 复跑锚定最终分支头（八段全绿）
+           时间: 2026-12-03T15:21:57.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/87032788f1dd99f0477e661d90ca9f3b2c27ec57
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-H309-CUSTOM-DATA-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+        4. e90abf30  docs(DOCS-REQ-H309-CUSTOM-DATA): 修订件文件名对齐派发件（REQ-H309-CUSTOM-DATA）并同步引用
+           时间: 2026-12-03T15:21:37.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/e90abf3025ac5933b1ed0a49698a09327ea818a5
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-H309-CUSTOM-DATA-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+        5. a93f49a0  chore(DOCS-REQ-H309-CUSTOM-DATA): 增量复核 S-4——证据锚点订正至返工后 precheck 头
+           时间: 2026-12-03T15:20:59.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/a93f49a03e031e66a88d211e96329263b3a80478
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-H309-CUSTOM-DATA-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+        6. 343ddad2  chore(DOCS-REQ-H309-CUSTOM-DATA): precheck 复跑锚定返工后分支头（八段全绿）
+           时间: 2026-12-03T15:17:37.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/343ddad2917708a3c10e8c6a7823d1f1036bf0f1
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-H309-CUSTOM-DATA-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+        7. e1be19ea  fix(DOCS-REQ-H309-CUSTOM-DATA): 评审处置——补 custom_data required 守卫、删档位独立制品、REG-PROTO-08 补增量锚点
+           时间: 2026-12-03T15:17:07.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/e1be19ea1340011ebea0a0869afc5da610339d3a
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-H309-CUSTOM-DATA-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+        8. a70a1d1f  chore(DOCS-REQ-H309-CUSTOM-DATA): 证据断面（precheck 全绿 + contracttest + 登记链零新增红 + gen 两轮幂等）
+           时间: 2026-12-03T15:10:33.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/a70a1d1f9d02ca146f11aba6e9b99ce7aa29384b
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-H309-CUSTOM-DATA-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+        9. 4053ebc0  feat(DOCS-REQ-H309-CUSTOM-DATA): H309 详情契约新增 custom_data（map<string,string>，字段 40）
+           时间: 2026-12-03T15:07:34.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/4053ebc096cffd6b2c226d98d6c3f46e4ee80ab3
+           分支: event-add-source-20261203, feature/BASE-M3-GC-EVENT-SOURCE-CONTRACT, feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-H309-CUSTOM-DATA-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+       10. 71cc36d4  docs(DOCS-GAI-DEVICE-IDENTITY-CLARIFY): 增量复核 PASS 记录与白名单表述对齐
+           时间: 2026-12-03T18:18:16.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/71cc36d40ad86c1d0db04c76690bcc151b420061
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract
+       11. 0e7458e9  docs(DOCS-GAI-DEVICE-IDENTITY-CLARIFY): 门禁复跑制品（最终 tip 锚定）
+           时间: 2026-12-03T18:16:07.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/0e7458e9fa5982d8ac3bfdda60f221f7f302e6ca
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract
+       12. 4c451019  fix(DOCS-GAI-DEVICE-IDENTITY-CLARIFY): 白名单前缀收窄至 device_uid 属性级（fail-closed）
+           时间: 2026-12-03T18:15:52.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/4c451019fb04708f3cd6fc697bc5fc62e4dbbeb8
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract
+       13. f5d77fc9  docs(DOCS-GAI-DEVICE-IDENTITY-CLARIFY): 门禁复跑制品（修复后全绿）
+           时间: 2026-12-03T18:15:14.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/f5d77fc901768de819f9821f10979615e9e4ab54
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract
+       14. 15dbe377  fix(DOCS-GAI-DEVICE-IDENTITY-CLARIFY): 评审阻塞处置——补描述白名单与验证证据
+           时间: 2026-12-03T18:14:54.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/15dbe377f0576723ee973da9ec53be55994183ce
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract
+       15. 41503f23  docs(DOCS-GAI-DEVICE-IDENTITY-CLARIFY): 门禁预检制品（八段全绿）
+           时间: 2026-12-03T18:07:13.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/41503f237a0ff31c7775aaa524145097d354d3fe
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract
+       16. 1c2c20ea  docs(DOCS-GAI-DEVICE-IDENTITY-CLARIFY): 设备标识口径补充（device_uid 来源 + custom_data.device_id 区分）
+           时间: 2026-12-03T18:06:40.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/1c2c20ea8cc75e65777abe711890bb9b3a01bd60
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract
+       17. c0d30dcf  Merge branch 'feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim' into 'master'
+           时间: 2026-12-03T09:26:04.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/c0d30dcfc9a7314004c6d346a60b12d2ae082fec
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, master
+       18. c7942eef  chore(OPT-EVIDENCE-SLIM-NETWORK-TYPE): 精简 network_type 任务 evidence（移除门禁原始输出、保留结论与评审报告）
+           时间: 2026-12-03T17:15:38.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/c7942eef1324a30e54d2c5f976b17a0e8c594d3d
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+       19. a8431eb7  Merge branch 'feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract' into 'master'
+           时间: 2026-12-03T09:14:00.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/a8431eb70c28c1ddc90dd8061925cbeb60f9cc88
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+       20. a3fb4228  docs(DOCS-REQ-NETWORK-TYPE-LATEST): 完成态收口——任务勾选与评审报告入证
+           时间: 2026-12-03T16:59:57.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/a3fb422859f345905e41e98164270525012bbffa
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+       21. 5f714be7  fix(DOCS-REQ-NETWORK-TYPE-LATEST): 评审返工——§8 窗口段同步新口径 + §11/步1 订正 + 完成态退回
+           时间: 2026-12-03T16:57:41.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/5f714be79669e5143fe60160dec59d6bf917ba70
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+       22. 75c66018  docs(DOCS-REQ-NETWORK-TYPE-LATEST): rebase 后门禁复跑断面
+           时间: 2026-12-03T16:49:54.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/75c66018fb8e83062e20da15133e935dd449bda6
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+       23. 76a72a96  docs(DOCS-REQ-NETWORK-TYPE-LATEST): 证据收口——tasks 勾选与门禁断面
+           时间: 2026-12-03T16:48:34.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/76a72a9661f5838971b18dfe4a0616d9444079de
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+       24. 2d34c1bb  docs(DOCS-REQ-NETWORK-TYPE-LATEST): network_type 语义订正——TX1 首写 + H101 续接非空覆盖
+           时间: 2026-12-03T16:48:34.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/2d34c1bb1ec30677e45da4122712810acb1f2a3c
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+       25. 59500e76  Merge branch 'feature/REQ-GAI-H434-CLIENT-CONFIG' into 'master'
+           时间: 2026-12-03T08:25:30.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/59500e76f61d049f5f45886c2c296ecca0d100bd
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, master
+       26. 5009d9a5  fix(REQ-GAI-H434-CLIENT-CONFIG): 评审整改——H436 六键回滚口径与登记面订正
+           时间: 2026-12-03T16:13:11.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/5009d9a5021a785dae10e623ea42454c5798bf11
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+       27. 0891e298  feat(REQ-GAI-H434-CLIENT-CONFIG): H434 下发历史快照增加 client_config 六键
+           时间: 2026-12-03T16:02:25.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/0891e298f14b2034c9f744bff93d7bfcb8ec9ace
+           分支: feature/DOCS-GAI-DEVICE-IDENTITY-CLARIFY-contract, feature/DOCS-REQ-NETWORK-TYPE-LATEST-contract, feature/OPT-EVIDENCE-SLIM-NETWORK-TYPE-evidence-slim, feature/REQ-GAI-H434-CLIENT-CONFIG, master
+      MR记录（按时间倒序）：
+        1. MR#1075 feat(DOCS-REQ-H309-CUSTOM-DATA): H309 详情契约新增 custom_data（map<string,string>，字段 40）
+           时间: 2026-12-03T07:10:47.166Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/merge_requests/1075
+    • msdk/rispari/server/admin-gateway             提交:  17  MR:  7  Commit评论:  0  MR评论:  0 分支:chore/AG-REQ-H309-EVIDENCE-SLIM, develop, feature/AG-REQ-H309-CUSTOM-DATA, feature/REQ-GAI-H434-CLIENT-CONFIG, feature/faq-ticket-1126, master, pre, test (+1,591 / -866)
+      提交记录（按时间倒序）：
+        1. d3edddd7  chore(AG-REQ-H309-CUSTOM-DATA): 证据断面最小化
+           时间: 2026-12-03T17:33:53.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/d3edddd735aa3fdf6fbcdd3b87b6a16f94ffc723
+           分支: chore/AG-REQ-H309-EVIDENCE-SLIM, develop, feature/faq-ticket-1126, master, pre, test
+        2. f59a1eec  Merge branch 'feature/AG-REQ-H309-CUSTOM-DATA' into 'feature/faq-ticket-1126'
+           时间: 2026-12-03T09:30:55.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/f59a1eecc2920196521b21e20700354981edd60a
+           分支: chore/AG-REQ-H309-EVIDENCE-SLIM, develop, feature/faq-ticket-1126, master, pre, test
+        3. e186ec09  chore(AG-REQ-H309-CUSTOM-DATA): 评审报告与建议处置
+           时间: 2026-12-03T17:04:07.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/e186ec09da7b4fea80ea6d27ee391a0f6d9a25a8
+           分支: chore/AG-REQ-H309-EVIDENCE-SLIM, develop, feature/AG-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, master, pre, test
+        4. 84cb5bde  chore(AG-REQ-H309-CUSTOM-DATA): 证据——门禁归因与 descriptor 注入自证
+           时间: 2026-12-03T16:56:54.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/84cb5bde1fc8cf53659dfd0079a20fa933c82d8d
+           分支: chore/AG-REQ-H309-EVIDENCE-SLIM, develop, feature/AG-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, master, pre, test
+        5. 51a7e584  feat(AG-REQ-H309-CUSTOM-DATA): H309 详情恒下发 custom_data
+           时间: 2026-12-03T16:52:59.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/51a7e584a0af1a080c331470abacd0d0902bcc60
+           分支: chore/AG-REQ-H309-EVIDENCE-SLIM, develop, feature/AG-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, master, pre, test
+        6. bc7ee21c  Merge branch 'feature/REQ-GAI-H434-CLIENT-CONFIG' into 'feature/faq-ticket-1126'
+           时间: 2026-12-03T08:25:35.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/bc7ee21cd13ff57c04f40c78b6b154acc1e5970d
+           分支: chore/AG-REQ-H309-EVIDENCE-SLIM, develop, feature/AG-REQ-H309-CUSTOM-DATA, feature/faq-ticket-1126, master, pre, test
+        7. aa09e812  fix(REQ-GAI-H434-CLIENT-CONFIG): 评审建议处置——doc 注释去决策号、回滚测试非空密钥、副本登记
+           时间: 2026-12-03T16:13:12.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/aa09e812050d89dcc5e9f5c0f04fc26408a3adc7
+           分支: chore/AG-REQ-H309-EVIDENCE-SLIM, develop, feature/AG-REQ-H309-CUSTOM-DATA, feature/REQ-GAI-H434-CLIENT-CONFIG, feature/faq-ticket-1126, master, pre, test
+        8. fe080f5d  feat(REQ-GAI-H434-CLIENT-CONFIG): 下发审计快照写入 client_config 并输出 H434 六键
+           时间: 2026-12-03T15:58:01.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/fe080f5dc655302486d94b0b7854bf18aec66480
+           分支: chore/AG-REQ-H309-EVIDENCE-SLIM, develop, feature/AG-REQ-H309-CUSTOM-DATA, feature/REQ-GAI-H434-CLIENT-CONFIG, feature/faq-ticket-1126, master, pre, test
+        9. b96faa82  Merge branch 'feature/faq-ticket-1126' into 'develop'
+           时间: 2026-12-03T09:37:48.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/b96faa829310504b7d1d2ac2c7776f14b201190f
+           分支: develop
+       10. fb427f5c  Merge branch 'chore/AG-REQ-H309-EVIDENCE-SLIM' into 'feature/faq-ticket-1126'
+           时间: 2026-12-03T09:35:19.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/fb427f5c1feded6f8489e6b12885cd7047d3bfbd
+           分支: develop, feature/faq-ticket-1126, master, pre, test
+       11. 867bc89d  Merge branch 'feature/faq-ticket-1126' into 'develop'
+           时间: 2026-12-03T08:26:30.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/867bc89d81567af13ff4a01d84884e9ad5b4fc4f
+           分支: develop
+       12. 0166a6d7  chore(REQ-GAI-H434-CLIENT-CONFIG): 契约副本来源回填 docs 合入态 59500e76
+           时间: 2026-12-03T16:26:38.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/0166a6d7b3bde0e189a7ee007e596cf63908396a
+           分支: feature/REQ-GAI-H434-CLIENT-CONFIG
+       13. 33db476d  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T10:05:53.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/33db476d0d445d8cf4cec776187981db95286c10
+           分支: master
+       14. 437539d9  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T07:21:59.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/437539d9346b7af1c46b1157ae715295abb4a6f5
+           分支: master
+       15. 51457944  Merge branch 'feature/faq-ticket-1126' into 'pre'
+           时间: 2026-12-03T09:38:44.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/51457944b0eb8063f562c73bfeefa86586678835
+           分支: pre
+       16. 836a9eee  Merge branch 'feature/faq-ticket-1126' into 'test'
+           时间: 2026-12-03T09:38:14.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/836a9eeef3e2a8bae4a61366f8410f34c2977254
+           分支: test
+       17. d44d2eb0  Merge branch 'feature/faq-ticket-1126' into 'test'
+           时间: 2026-12-03T08:26:53.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/d44d2eb047d20927c6d61a02ac731c1ebfa24568
+           分支: test
+      MR记录（按时间倒序）：
+        1. MR#820 AG-REQ-H309-CUSTOM-DATA
+           时间: 2026-12-03T09:38:58.342Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/820
+        2. MR#819 AG-REQ-H309-CUSTOM-DATA
+           时间: 2026-12-03T09:38:40.727Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/819
+        3. MR#818 AG-REQ-H309-CUSTOM-DATA
+           时间: 2026-12-03T09:38:09.626Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/818
+        4. MR#817 AG-REQ-H309-CUSTOM-DATA
+           时间: 2026-12-03T09:37:41.217Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/817
+        5. MR#815 feat(AG-REQ-H309-CUSTOM-DATA): H309 详情恒下发 custom_data
+           时间: 2026-12-03T08:57:05.730Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/815
+        6. MR#814 feat(REQ-GAI-H434-CLIENT-CONFIG): 下发审计快照写入 client_config 并输出 H434 六键
+           时间: 2026-12-03T08:26:47.186Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/814
+        7. MR#813 feat(REQ-GAI-H434-CLIENT-CONFIG): 下发审计快照写入 client_config 并输出 H434 六键
+           时间: 2026-12-03T08:26:23.013Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/813
+    • msdk/rispari/tools/server-coordination        提交:   9  MR:  0  Commit评论:  0  MR评论:  0 分支:feature/OPT-A2A-CWD-RULE, feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering, feature/OPT-KUBECTL-CHEATSHEET-aliyun, master (+375 / -139)
+      提交记录（按时间倒序）：
+        1. 6b04b9b1  docs(OPT-A2A-CWD-RULE): A2A 派发 cwd 必须取目标仓根
+           时间: 2026-12-03T16:48:47.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/commit/6b04b9b1f8bfd0c80bad29520c8ffb1de4bab982
+           分支: feature/OPT-A2A-CWD-RULE, feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering, master
+        2. 8ad2e20d  Merge branch 'feature/OPT-KUBECTL-CHEATSHEET-aliyun' into 'master'
+           时间: 2026-12-03T03:53:26.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/commit/8ad2e20d52a3c8ee38cc115456b8d8b5f777b98f
+           分支: feature/OPT-A2A-CWD-RULE, feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering, master
+        3. dc6ade70  docs(OPT-KUBECTL-CHEATSHEET): 修正 pod 异常筛选命令的 awk 兼容性
+           时间: 2026-12-03T11:49:19.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/commit/dc6ade702023d26f5d046b92aaa41cf3aeb6e4fd
+           分支: feature/OPT-A2A-CWD-RULE, feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering, feature/OPT-KUBECTL-CHEATSHEET-aliyun, master
+        4. 7df12212  docs(OPT-KUBECTL-CHEATSHEET): 补命名空间资源总览与服务清单快照
+           时间: 2026-12-03T11:44:46.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/commit/7df122120934c6f0dba0bb32e3fc9d52eae059ae
+           分支: feature/OPT-A2A-CWD-RULE, feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering, feature/OPT-KUBECTL-CHEATSHEET-aliyun, master
+        5. b408ab5d  docs(OPT-KUBECTL-CHEATSHEET): 评审 B-1 收敛命令单一事实源
+           时间: 2026-12-03T11:39:18.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/commit/b408ab5d7b903a1034a25715b3555959890fc4e3
+           分支: feature/OPT-A2A-CWD-RULE, feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering, feature/OPT-KUBECTL-CHEATSHEET-aliyun, master
+        6. 4857c73b  docs(OPT-KUBECTL-CHEATSHEET): 新增 kubectl 高频命令速查 reference
+           时间: 2026-12-03T11:36:23.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/commit/4857c73bb599f8eb353bf5235a9bbac347e89f70
+           分支: feature/OPT-A2A-CWD-RULE, feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering, feature/OPT-KUBECTL-CHEATSHEET-aliyun, master
+        7. 6a783443  fix(OPT-EVIDENCE-REPO-TIERING): 评审返工——协调仓判据同源 + 业务仓 selection-records 冲突消解 + 分发面归类订正
+           时间: 2026-12-03T17:37:20.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/commit/6a783443830a035ccd8d58174095e75fc6120591
+           分支: feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering
+        8. f864ce11  feat(OPT-EVIDENCE-REPO-TIERING): 契约仓 evidence 节点级 description-only + 业务仓最小断面
+           时间: 2026-12-03T17:33:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/commit/f864ce113f0dfb0648e712aac6efd214d31b2be4
+           分支: feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering
+        9. b5892d08  Merge branch 'feature/OPT-A2A-CWD-RULE' into 'master'
+           时间: 2026-12-03T08:53:43.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/commit/b5892d08c8f97ff9f868f2b614913f19f76296bc
+           分支: feature/OPT-EVIDENCE-REPO-TIERING-evidence-tiering, master
+    • msdk/rispari/server/report                    提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:develop, feat/event_source_m-7191573905, master, pre, test 
+      提交记录（按时间倒序）：
+        1. f9db40c4  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T07:21:56.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/report/-/commit/f9db40c4b82b089911918b5a6668b83454373935
+           分支: develop, feat/event_source_m-7191573905, master, pre, test
+    • msdk/rispari/server/admin-ws-gateway          提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:master 
+      提交记录（按时间倒序）：
+        1. 5c9d5c6d  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T07:22:02.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-ws-gateway/-/commit/5c9d5c6d3f3760d6bf9739b054c4014923f6c62f
+           分支: master
+    • msdk/rispari/server/player-gateway            提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:master 
+      提交记录（按时间倒序）：
+        1. 3f08371f  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T07:21:52.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/player-gateway/-/commit/3f08371f0644f4af01f6b2d43fdb1ee723a1e328
+           分支: master
+    • msdk/rispari/server/im-scheduler              提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:master 
+      提交记录（按时间倒序）：
+        1. cc89d042  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T07:22:07.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-scheduler/-/commit/cc89d0420a63f3607db626997d040d50bb9fe0e6
+           分支: master
+
+用户: likongquan
+  识别: levirli@moonton.com
+  出现过的名字: likongquan, 李孔权(Levir)
+  总提交    : 14 次
+  总新增/删除: +563 / -30
+  Merge Requests: 8 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 22
+  按项目分布:
+    • msdk/accountsupport                           提交:   6  MR:  4  Commit评论:  0  MR评论:  0 分支:feat/aliyun_config, test, test-aliyun, test_conflicts (+9 / -11)
+      提交记录（按时间倒序）：
+        1. a04c6b1c  chore(deps): 升级 aws 组件至 v1.7.7
+           时间: 2026-12-03T17:33:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/commit/a04c6b1c5a04374825812e36e00795d67607eed2
+           分支: feat/aliyun_config, test-aliyun
+        2. fa7af80e  chore(deps): 升级 go-component/aws 至含 Tair DDB 专用 CA 隔离的 master 提交
+           时间: 2026-12-03T17:15:53.000+08:00
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/commit/fa7af80efc25ce1d6de59c910c1898f1bb68e390
+           分支: feat/aliyun_config, test-aliyun
+        3. a94b59cb  Merge branch 'test_conflicts' into 'test'
+           时间: 2026-12-03T13:22:35.000+00:00
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/commit/a94b59cb914daf0d2206f4ebd9ead5326014b82d
+           分支: test
+        4. 587613da  升级aws 版本
+           时间: 2026-12-03T21:21:55.000+08:00
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/commit/587613da6f990b1e6ba3abfa0a0fb8ecb8c78fea
+           分支: test, test_conflicts
+        5. 36a1d396  Merge branch 'feat/aliyun_config' into 'test-aliyun'
+           时间: 2026-12-03T09:35:13.000+00:00
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/commit/36a1d3968fc40f21341058130d2400b706c4c7e7
+           分支: test-aliyun
+        6. 5fecc6f6  Merge branch 'feat/aliyun_config' into 'test-aliyun'
+           时间: 2026-12-03T09:17:08.000+00:00
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/commit/5fecc6f6d67893aed90d148d76be5b3475416ff8
+           分支: test-aliyun
+      MR记录（按时间倒序）：
+        1. MR#201 升级aws 版本
+           时间: 2026-12-03T13:22:29.061Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/merge_requests/201
+        2. MR#200 chore(deps): 升级 aws 组件至 v1.7.7
+           时间: 2026-12-03T09:35:07.720Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/merge_requests/200
+        3. MR#199 chore(deps): 升级 go-component/aws 至含 Tair DDB 专用 CA 隔离的 master 提交
+           时间: 2026-12-03T09:17:03.830Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/merge_requests/199
+        4. MR#198 Feat/aliyun config
+           时间: 2026-12-03T03:06:35.756Z
+           状态: closed
+           链接: http://lf.git.oa.mt/msdk/accountsupport/-/merge_requests/198
+    • go-component/aws                              提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:feat/ddb_aliyun, master (+545 / -4)
+      提交记录（按时间倒序）：
+        1. e9d2cf11  feat(dynamodbx): 为 Tair DynamoDB 启用专用 CA 信任隔离
+           时间: 2026-12-03T16:45:57.000+08:00
+           链接: http://lf.git.oa.mt/go-component/aws/-/commit/e9d2cf1174751599740aa8c53a0372299cfb29a1
+           分支: feat/ddb_aliyun, master
+        2. 024a2b56  Merge branch 'feat/ddb_aliyun' into 'master'
+           时间: 2026-12-03T08:55:47.000+00:00
+           链接: http://lf.git.oa.mt/go-component/aws/-/commit/024a2b56059ec606f1fd0a6b61ba568ff11a6329
+           分支: master
+      MR记录（按时间倒序）：
+        1. MR#30 feat(dynamodbx): 为 Tair DynamoDB 启用专用 CA 信任隔离
+           时间: 2026-12-03T08:49:02.950Z
+           状态: merged
+           链接: http://lf.git.oa.mt/go-component/aws/-/merge_requests/30
+    • msdk/push                                     提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:feat/aliyun_config, test-aliyun (+3 / -5)
+      提交记录（按时间倒序）：
+        1. ab452d4f  chore(deps): 升级 aws 组件至 v1.7.7
+           时间: 2026-12-03T21:53:18.000+08:00
+           链接: http://lf.git.oa.mt/msdk/push/-/commit/ab452d4f63f5d0fa7d389d9ab69ec119a94ceb68
+           分支: feat/aliyun_config, test-aliyun
+        2. 82ecda7e  Merge branch 'feat/aliyun_config' into 'test-aliyun'
+           时间: 2026-12-03T13:53:56.000+00:00
+           链接: http://lf.git.oa.mt/msdk/push/-/commit/82ecda7eab2d82f41d30a41f9338ad64e38571ae
+           分支: test-aliyun
+      MR记录（按时间倒序）：
+        1. MR#230 chore(deps): 升级 aws 组件至 v1.7.7
+           时间: 2026-12-03T13:53:51.190Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/push/-/merge_requests/230
+    • msdk/pay                                      提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:feat/aliyun_config, test-aliyun (+3 / -5)
+      提交记录（按时间倒序）：
+        1. 2eea63ba  chore(deps): 升级 aws 组件至 v1.7.7
+           时间: 2026-12-03T17:33:19.000+08:00
+           链接: http://lf.git.oa.mt/msdk/pay/-/commit/2eea63bac8ce8df1cb08a9562bbe874ac0c72cfa
+           分支: feat/aliyun_config, test-aliyun
+        2. f7b16c04  Merge branch 'feat/aliyun_config' into 'test-aliyun'
+           时间: 2026-12-03T09:35:48.000+00:00
+           链接: http://lf.git.oa.mt/msdk/pay/-/commit/f7b16c04ee71fbef80c9ef4fc23376168b85e089
+           分支: test-aliyun
+      MR记录（按时间倒序）：
+        1. MR#656 chore(deps): 升级 aws 组件至 v1.7.7
+           时间: 2026-12-03T09:35:44.370Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/pay/-/merge_requests/656
+    • msdk/account                                  提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:feat/aliyun_config, test-aliyun (+3 / -5)
+      提交记录（按时间倒序）：
+        1. 658b691d  chore(deps): 升级 aws 组件至 v1.7.7
+           时间: 2026-12-03T21:07:56.000+08:00
+           链接: http://lf.git.oa.mt/msdk/account/-/commit/658b691dcf0bb5dbef6645206e50ca842fafdef7
+           分支: feat/aliyun_config, test-aliyun
+        2. a96972d7  Merge branch 'feat/aliyun_config' into 'test-aliyun'
+           时间: 2026-12-03T13:08:51.000+00:00
+           链接: http://lf.git.oa.mt/msdk/account/-/commit/a96972d72affa5f1bf704d57cfc8c92326074248
+           分支: test-aliyun
+      MR记录（按时间倒序）：
+        1. MR#1808 chore(deps): 升级 aws 组件至 v1.7.7
+           时间: 2026-12-03T13:08:45.732Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/account/-/merge_requests/1808
+
+用户: 徐腾飞(Tengfei)
+  识别: tengfeixu@moonton.com
+  出现过的名字: tengfeixu, 徐腾飞(Tengfei)
+  总提交    : 12 次
+  总新增/删除: +110 / -44
+  Merge Requests: 9 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 21
+  按项目分布:
+    • msdk/rispari/server/im-policy                 提交:  10  MR:  8  Commit评论:  0  MR评论:  0 分支:develop, feature/faq-ticket-1126, master, pre, test (+82 / -31)
+      提交记录（按时间倒序）：
+        1. cbfcd472  Merge branch 'feature/faq-ticket-1126' into 'develop'
+           时间: 2026-12-03T08:29:24.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/cbfcd47212cd8c7cc3c577540e9dad9aeeb9006d
+           分支: develop
+        2. 64015305  feat(aipolicy): 上报 AI 结果时携带服务端事件来源
+           时间: 2026-12-03T16:28:32.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/64015305ab35b3417f8a3692b08ce6ee896cd34d
+           分支: develop, feature/faq-ticket-1126, master, pre, test
+        3. 2b072a44  Merge branch 'feature/faq-ticket-1126' into 'develop'
+           时间: 2026-12-03T06:51:02.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/2b072a44df517343d6842558a8f2829500159345
+           分支: develop
+        4. db6d26ed  feat(aipolicy): 记录工单摘要 RPC 日志
+           时间: 2026-12-03T14:50:30.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/db6d26edbd801ad5578637f476fa86730dd953f2
+           分支: develop, feature/faq-ticket-1126, master, pre, test
+        5. 43f5a3b3  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T08:30:30.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/43f5a3b3737483f86c158efccbc3017081bbe971
+           分支: master
+        6. 02e7e24f  Merge branch 'feature/faq-ticket-1126' into 'master'
+           时间: 2026-12-03T06:53:56.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/02e7e24faf1a1c0072c2dfb188840c1154947af6
+           分支: master
+        7. 42df4e39  Merge branch 'feature/faq-ticket-1126' into 'pre'
+           时间: 2026-12-03T08:30:17.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/42df4e39cdf4112df575e97528e0a185c9aecc37
+           分支: pre
+        8. a2ea13ed  Merge branch 'feature/faq-ticket-1126' into 'pre'
+           时间: 2026-12-03T06:51:48.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/a2ea13ed9828904f4609367bb3992de025c5a114
+           分支: pre
+        9. 1b47231c  Merge branch 'feature/faq-ticket-1126' into 'test'
+           时间: 2026-12-03T08:29:50.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/1b47231cc191f28f0043f592a5128b3de2b59b7c
+           分支: test
+       10. f92ec676  Merge branch 'feature/faq-ticket-1126' into 'test'
+           时间: 2026-12-03T06:51:35.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/commit/f92ec676b3c0df5025269beb4a8a34f0cb207466
+           分支: test
+      MR记录（按时间倒序）：
+        1. MR#44 feat(aipolicy): 上报 AI 结果时携带服务端事件来源
+           时间: 2026-12-03T08:30:27.397Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/merge_requests/44
+        2. MR#43 feat(aipolicy): 上报 AI 结果时携带服务端事件来源
+           时间: 2026-12-03T08:30:12.967Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/merge_requests/43
+        3. MR#42 feat(aipolicy): 上报 AI 结果时携带服务端事件来源
+           时间: 2026-12-03T08:29:47.473Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/merge_requests/42
+        4. MR#41 feat(aipolicy): 上报 AI 结果时携带服务端事件来源
+           时间: 2026-12-03T08:29:20.626Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/merge_requests/41
+        5. MR#40 Feature/faq ticket 1126
+           时间: 2026-12-03T06:51:59.616Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/merge_requests/40
+        6. MR#39 feat(aipolicy): 记录工单摘要 RPC 日志
+           时间: 2026-12-03T06:51:45.028Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/merge_requests/39
+        7. MR#38 feat(aipolicy): 记录工单摘要 RPC 日志
+           时间: 2026-12-03T06:51:32.240Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/merge_requests/38
+        8. MR#37 feat(aipolicy): 记录工单摘要 RPC 日志
+           时间: 2026-12-03T06:50:54.958Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-policy/-/merge_requests/37
+    • publish_platform/kol                          提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:dev, opt/publish-batch-m-7181763143 (+28 / -13)
+      提交记录（按时间倒序）：
+        1. 73a470f0  Merge branch 'opt/publish-batch-m-7181763143' into 'dev'
+           时间: 2026-12-03T06:27:27.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/kol/-/commit/73a470f00265686828a33d2aefe599059d2714b2
+           分支: dev
+        2. e0a347f3  fix(sync): 跳过排期同步首分钟的进度通知
+           时间: 2026-12-03T14:24:28.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/kol/-/commit/e0a347f3108282311ca240e9bb9dc587aa766d55
+           分支: dev, opt/publish-batch-m-7181763143
+      MR记录（按时间倒序）：
+        1. MR#2556 fix(sync): 跳过排期同步首分钟的进度通知
+           时间: 2026-12-03T06:27:17.818Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/kol/-/merge_requests/2556
+
+用户: 徐晨杰(Tito)
+  识别: titoxu@moonton.com
+  出现过的名字: tito, 徐晨杰(Tito)
+  总提交    : 18 次
+  总新增/删除: +1,642 / -414
+  Merge Requests: 1 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 19
+  按项目分布:
+    • msdk/rispari/web/im-agent                     提交:   7  MR:  0  Commit评论:  0  MR评论:  0 分支:main (+165 / -83)
+      提交记录（按时间倒序）：
+        1. 36b63824  chore(release): 顺延 im-agent 发布版本至 1.4.117 m-7177215233
+           时间: 2026-12-03T18:15:11.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/36b63824de7cf3931a20d442455391e29d3656d2
+           分支: main
+        2. 751f7978  chore(release): 合入客诉玩家信息字段调整 m-7177215233
+           时间: 2026-12-03T18:13:30.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/751f7978947cd3d6d1a0c3432df49839dd1dc5cf
+           分支: main
+        3. c1411d22  chore(release): 迭代 im-agent 至 1.4.116 m-7177215233
+           时间: 2026-12-03T18:13:22.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/c1411d229c9683de8ef5190964445d9eae7cc6cd
+           分支: main
+        4. 4cca09f3  fix(cs): 按客户端参数对齐客诉玩家信息字段 m-7177215233
+           时间: 2026-12-03T18:13:22.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/4cca09f30a6a6809488d8f7d9b7df78a8ad9abbc
+           分支: main
+        5. ce1ffa91  chore(release): 合入客诉玩家信息对局字段调整 m-7177215233
+           时间: 2026-12-03T14:54:54.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/ce1ffa918c0dd03422b018f6f69db244d683402a
+           分支: main
+        6. a55575d3  chore(release): 迭代 im-agent 至 1.4.111 m-7177215233
+           时间: 2026-12-03T14:54:48.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/a55575d32ed39868ab890471d94850c21d2c66d8
+           分支: main
+        7. d5d5a08c  fix(cs): 隐藏客诉玩家信息中的对局字段 m-7177215233
+           时间: 2026-12-03T14:54:48.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/d5d5a08c86e7c8b3cc442899e0667b99f33320a1
+           分支: main
+    • msdk/rispari/web/im-user                      提交:   7  MR:  0  Commit评论:  0  MR评论:  0 分支:main (+1,379 / -324)
+      提交记录（按时间倒序）：
+        1. 59d9c7cf  test(player): 核验新历史入口的身份隔离、滚动与工单导航 m-7147756326
+           时间: 2026-12-03T14:29:20.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-user/-/commit/59d9c7cfe53e711ec4c403df01fe6c19d6696a7c
+           分支: main
+        2. 5769a65c  fix(attachments): 还原多图网格、PDF 文件卡与音频预览 m-7147756326
+           时间: 2026-12-03T14:26:55.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-user/-/commit/5769a65c3cec452ed3fc1a848657dcabb3dd0b78
+           分支: main
+        3. 1bb6f506  fix(workorder): 对齐详情导航、进度节点与时间线 m-7147756326
+           时间: 2026-12-03T14:26:55.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-user/-/commit/1bb6f5060955adf8a01eb5b4d0f58c688b43da67
+           分支: main
+        4. 4da64082  fix(history): 接续只读历史并区分主动打开与触顶翻页 m-7147756326
+           时间: 2026-12-03T14:26:55.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-user/-/commit/4da64082084db6e2588a356df9e17e2472de1e43
+           分支: main
+        5. 9a5a7bcd  fix(player): 还原服务记录、举报、转人工及评价表单 m-7147756326
+           时间: 2026-12-03T14:26:54.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-user/-/commit/9a5a7bcdd8ca40b3fe9234a3ac64c9997e40e96b
+           分支: main
+        6. 87635f1c  fix(chat): 对齐会话顶栏、问题菜单及底部输入区 m-7147756326
+           时间: 2026-12-03T14:26:54.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-user/-/commit/87635f1cb166d54fe6a303c1e61375c6915c8515
+           分支: main
+        7. 36a97dd7  merge(player): 汇入设计走查依赖的历史定位、工单分页和评价修复 m-7147756326
+           时间: 2026-12-03T14:24:44.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-user/-/commit/36a97dd7e2973c63289e661bcb8b8660b5be3d23
+           分支: main
+    • publish_platform/web/kol                      提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:main (+25 / -6)
+      提交记录（按时间倒序）：
+        1. 23f78390  Merge branch 'codex/fix-batch-acceptance-5.40.1-m-7181763143' into 'main'
+           时间: 2026-12-03T06:57:18.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/kol/-/commit/23f783904b6cad65d2ec4f98027c517c428807b1
+           分支: main
+        2. 5406f4a4  fix: 批量任务验收布局修复并更新版本至 5.40.1 m-7181763143
+           时间: 2026-12-03T06:57:18.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/kol/-/commit/5406f4a4714408fbac48be2dd629ac635198b5e6
+           分支: main
+      MR记录（按时间倒序）：
+        1. MR#835 fix: 批量任务验收布局修复并更新版本至 5.40.1 m-7181763143
+           时间: 2026-12-03T06:55:37.364Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/kol/-/merge_requests/835
+    • msdk/rispari/web/im-docs                      提交:   2  MR:  0  Commit评论:  0  MR评论:  0 分支:main (+73 / -1)
+      提交记录（按时间倒序）：
+        1. 262b0e1d  docs(player): 归档历史客诉、详情和附件复验 m-7147756326
+           时间: 2026-12-03T14:27:34.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-docs/-/commit/262b0e1d4f33438aae20f9db838366153d71db8b
+           分支: main
+        2. 6114015f  docs(player): 归档会话菜单和业务表单设计对照 m-7147756326
+           时间: 2026-12-03T14:27:34.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-docs/-/commit/6114015f269b1006170ee16fed85906c9c98ec48
+           分支: main
+
+用户: 田雪健(Storm)
+  识别: stormtian@moonton.com
+  出现过的名字: 田雪健(Storm)
+  总提交    : 9 次
+  总新增/删除: +660 / -176
+  Merge Requests: 5 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 14
+  按项目分布:
+    • publish_platform/atlas                        提交:   6  MR:  3  Commit评论:  0  MR评论:  0 分支:codex/bi-cn-istio-routing, codex/bi-cn-routing, master (+644 / -176)
+      提交记录（按时间倒序）：
+        1. 027331d9  docs(bi-cn): 澄清 Istio 直连与 Go 专项职责
+           时间: 2026-12-03T11:15:22.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/commit/027331d95a96e83b7812805372b4430235236122
+           分支: codex/bi-cn-istio-routing, master
+        2. 4001b18e  Merge branch 'codex/bi-cn-routing' into 'master'
+           时间: 2026-12-03T10:20:46.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/commit/4001b18e400b865c15e1c3aa39d33d37c287eb0a
+           分支: codex/bi-cn-istio-routing, master
+        3. 5d3ae8ac  docs(bi-cn): 完善国服 BI 与自归因排查图谱
+           时间: 2026-12-03T18:11:08.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/commit/5d3ae8ac6048462ccf4346e3cb1f83f02971aa3e
+           分支: codex/bi-cn-istio-routing, codex/bi-cn-routing, master
+        4. 67779710  Merge branch 'codex/bi-cn-routing' into 'master'
+           时间: 2026-12-03T07:58:56.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/commit/677797100b58b80e54f0e709fe349e22aec9de25
+           分支: codex/bi-cn-istio-routing, master
+        5. 71302011  docs: 建立项目排查图谱与接入指南
+           时间: 2026-12-03T15:55:13.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/commit/71302011cc60244926424543929f55471d5a52ad
+           分支: codex/bi-cn-istio-routing, codex/bi-cn-routing, master
+        6. 9f74484c  Merge branch 'codex/bi-cn-istio-routing' into 'master'
+           时间: 2026-12-03T11:15:48.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/commit/9f74484c908d82f5fdc63947bf02b266834f5852
+           分支: master
+      MR记录（按时间倒序）：
+        1. MR#3 docs(bi-cn): 澄清 Istio 直连与 Go 专项职责
+           时间: 2026-12-03T10:52:22.076Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/merge_requests/3
+        2. MR#2 docs(bi-cn): 完善国服 BI 与自归因排查图谱
+           时间: 2026-12-03T10:14:58.161Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/merge_requests/2
+        3. MR#1 docs: 建立项目排查图谱与接入指南
+           时间: 2026-12-03T07:55:40.750Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/merge_requests/1
+    • publish_platform/ad_bi/gms_ad_bi_cn           提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:feat/m-7148316629, feature/m-7165427692_switch_realtimeTable_4rule, main (+8 / -0)
+      提交记录（按时间倒序）：
+        1. 4128fcf4  docs: 添加 Atlas 排查导航 m-7148316629
+           时间: 2026-12-03T15:27:21.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/4128fcf4bc5158a6b42e3649bafe7f817c40d4c3
+           分支: feat/m-7148316629, feature/m-7165427692_switch_realtimeTable_4rule, main
+        2. a4d58b2b  Merge branch 'feat/m-7148316629' into 'main'
+           时间: 2026-12-03T08:04:15.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/a4d58b2b9a8e1bc3179a6caf9541261cd50f96c8
+           分支: feature/m-7165427692_switch_realtimeTable_4rule, main
+      MR记录（按时间倒序）：
+        1. MR#189 docs: 添加 Atlas 排查导航 m-7148316629
+           时间: 2026-12-03T07:51:59.186Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/merge_requests/189
+    • publish_platform/web/gams_ad_bi_in            提交:   1  MR:  1  Commit评论:  0  MR评论:  0 分支:feat/m-7148316629 (+8 / -0)
+      提交记录（按时间倒序）：
+        1. 9b5721ba  docs: 添加 Atlas 排查导航 m-7148316629
+           时间: 2026-12-03T15:33:26.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_bi_in/-/commit/9b5721ba36fcc0d696f1db43e4659ca4a29d09b1
+           分支: feat/m-7148316629
+      MR记录（按时间倒序）：
+        1. MR#677 Draft: docs: 添加 Atlas 排查导航 m-7148316629
+           时间: 2026-12-03T07:51:57.623Z
+           状态: opened
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_bi_in/-/merge_requests/677
+
+用户: code-development
+  识别: group_508_bot8@moonton.com
+  出现过的名字: code-development
+  总提交    : 0 次
+  总新增/删除: +0 / -0
+  Merge Requests: 13 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 13
+  按项目分布:
+    • msdk/rispari/server/im-logic                  提交:   0  MR:  4  Commit评论:  0  MR评论:  0 
+      MR记录（按时间倒序）：
+        1. MR#1122 [LOOP-TASK T-LOCAL-M3-BOT-SENDER-IDENTITY-1] fix(IL-FIX-M3-BOT-SENDER-IDENTITY): BOT 发送方标识收敛为单一常量
+           时间: 2026-12-03T09:30:52.124Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1122
+        2. MR#1121 [LOOP-TASK T-LOCAL-M3-BOT-SENDER-IDENTITY-1] fix(IL-FIX-M3-BOT-SENDER-IDENTITY): BOT 发送方标识收敛为单一常量
+           时间: 2026-12-03T09:07:39.630Z
+           状态: closed
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1121
+        3. MR#1120 feat(IL-REQ-H309-CUSTOM-DATA): 详情读出口透出 TICKET.custom_data
+           时间: 2026-12-03T08:55:55.529Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1120
+        4. MR#1111 fix(IL-FAQ-1126): 富文本超链接书名号/引号纳入链接范围
+           时间: 2026-12-03T03:18:45.177Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/merge_requests/1111
+    • msdk/rispari/server/docs                      提交:   0  MR:  4  Commit评论:  0  MR评论:  0 
+      MR记录（按时间倒序）：
+        1. MR#1080 docs(DOCS-GAI-DEVICE-IDENTITY-CLARIFY): 设备标识口径补充（device_uid 来源 + custom_data.device_id 区分）
+           时间: 2026-12-03T10:07:27.110Z
+           状态: opened
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/merge_requests/1080
+        2. MR#1079 chore(OPT-EVIDENCE-SLIM-NETWORK-TYPE): 精简 network_type 任务证据（9→2 文件）
+           时间: 2026-12-03T09:16:25.937Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/merge_requests/1079
+        3. MR#1078 docs(DOCS-REQ-NETWORK-TYPE-LATEST): network_type 语义订正（TX1 首写 + H101 非空覆盖）
+           时间: 2026-12-03T08:48:22.505Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/merge_requests/1078
+        4. MR#1076 REQ-GAI-H434-CLIENT-CONFIG: H434 下发历史快照增加 client_config 六键
+           时间: 2026-12-03T08:03:16.695Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/merge_requests/1076
+    • msdk/rispari/tools/server-coordination        提交:   0  MR:  3  Commit评论:  0  MR评论:  0 
+      MR记录（按时间倒序）：
+        1. MR#248 feat(OPT-EVIDENCE-REPO-TIERING): 契约仓 evidence 节点级 description-only + 业务仓最小断面
+           时间: 2026-12-03T09:33:39.260Z
+           状态: opened
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/merge_requests/248
+        2. MR#247 docs(OPT-A2A-CWD-RULE): A2A 派发 cwd 归属纪律
+           时间: 2026-12-03T08:48:59.366Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/merge_requests/247
+        3. MR#246 docs(OPT-KUBECTL-CHEATSHEET): 新增 kubectl 高频命令速查 reference
+           时间: 2026-12-03T03:36:39.231Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/tools/server-coordination/-/merge_requests/246
+    • msdk/rispari/server/admin-gateway             提交:   0  MR:  2  Commit评论:  0  MR评论:  0 
+      MR记录（按时间倒序）：
+        1. MR#816 chore(AG-REQ-H309-CUSTOM-DATA): 证据断面最小化
+           时间: 2026-12-03T09:34:41.303Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/816
+        2. MR#812 REQ-GAI-H434-CLIENT-CONFIG: 下发审计快照写入 client_config 并输出 H434 六键
+           时间: 2026-12-03T08:03:25.305Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/812
+
+用户: 田元林(Candy)
+  识别: candytian@moonton.com
+  出现过的名字: candytian, 田元林(Candy)
+  总提交    : 6 次
+  总新增/删除: +133 / -48
+  Merge Requests: 3 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 9
+  按项目分布:
+    • publish_platform/web/cockpit                  提交:   5  MR:  2  Commit评论:  0  MR评论:  0 分支:feat/m-7166427916, feat/m-7171977573, main (+83 / -48)
+      提交记录（按时间倒序）：
+        1. b6611010  chore: m-7166427916 版本号升至 3.61.5
+           时间: 2026-12-03T20:14:57.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/b661101019301d10127b8ab540d1e355318ca238
+           分支: feat/m-7166427916, main
+        2. 9164137f  fix: m-7166427916 收视路由改为 esportsBoard 并定制导出文件名
+           时间: 2026-12-03T18:47:37.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/9164137fa2658fc2590b6e3931ec93b789ae4801
+           分支: feat/m-7166427916, main
+        3. 54221cea  fix: m-7171977573 社媒映射校验与竞品管理样式优化
+           时间: 2026-12-03T14:38:07.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/54221cea35f2064bebd80d6ef4de489b290074b9
+           分支: feat/m-7171977573
+        4. 3157cfe8  Merge branch 'feat/m-7166427916' into 'main'
+           时间: 2026-12-03T12:16:27.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/3157cfe8ddbcc2415d43f4fd65ee06d7cd2d7ddb
+           分支: main
+        5. ced70723  Merge branch 'feat/m-7166427916' into 'main'
+           时间: 2026-12-03T10:48:47.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/ced70723e2a2c21327334b44c2ee3ee814e2c22f
+           分支: main
+      MR记录（按时间倒序）：
+        1. MR#872 chore: m-7166427916 版本号升至 3.61.5
+           时间: 2026-12-03T12:16:22.451Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/merge_requests/872
+        2. MR#871 fix: m-7166427916 收视路由改为 esportsBoard 并定制导出文件名
+           时间: 2026-12-03T10:48:41.720Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/merge_requests/871
+    • publish_platform/web/team-knowledge           提交:   1  MR:  1  Commit评论:  0  MR评论:  0 分支:knowledge/cockpit-export-and-menu-path (+50 / -0)
+      提交记录（按时间倒序）：
+        1. 628864d2  docs: cockpit Blob 导出命名与菜单 key/路由边界
+           时间: 2026-12-03T20:01:50.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-knowledge/-/commit/628864d21c84b9b214e9b0c025a15ab35695c65f
+           分支: knowledge/cockpit-export-and-menu-path
+      MR记录（按时间倒序）：
+        1. MR#27 docs: cockpit Blob 导出命名与菜单 key/路由边界
+           时间: 2026-12-03T12:01:51.204Z
+           状态: opened
+           链接: http://lf.git.oa.mt/publish_platform/web/team-knowledge/-/merge_requests/27
+
+用户: 王景宏(Ceilf)
+  识别: ceilfwang@moonton.com
+  出现过的名字: ceilfwang, 王景宏(Ceilf)
+  总提交    : 5 次
+  总新增/删除: +2,366 / -34
+  Merge Requests: 4 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 9
+  按项目分布:
+    • publish_platform/web/team-skills              提交:   4  MR:  3  Commit评论:  0  MR评论:  0 分支:feat/adversarial-cr, feat/independent-review, main (+2,344 / -32)
+      提交记录（按时间倒序）：
+        1. 4e7ba16e  feat: [m-main] 新增 adversarial-cr 对抗式 CR skill
+           时间: 2026-12-03T01:59:14.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/commit/4e7ba16eb1c52459ff97f702c8dbfa0786ff4a64
+           分支: feat/adversarial-cr
+        2. 944e8a5b  feat: [m-main] 新增 independent-review 独立复查 skill
+           时间: 2026-12-03T02:20:56.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/commit/944e8a5b1bf70627c2d9e8bdf5416bfbfde1f2d1
+           分支: feat/independent-review
+        3. 40be8a63  fix: [m-main] CI 桩 skill 的 printf 改用 YAML 块标量
+           时间: 2026-12-03T04:02:29.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/commit/40be8a63f0ef60a618fbcc86465e2275c10edb91
+           分支: main
+        4. c8199081  feat: [m-main] install.sh 同时挂载 team-knowledge 的 skill
+           时间: 2026-12-03T03:55:24.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/commit/c8199081f018eddb0d8a5a0dc60499577faedb5f
+           分支: main
+      MR记录（按时间倒序）：
+        1. MR#6 feat: [m-main] install.sh 同时挂载 team-knowledge 的 skill
+           时间: 2026-12-03T11:55:25.967Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/merge_requests/6
+        2. MR#5 Draft: feat: [m-main] 新增 independent-review 独立复查 skill
+           时间: 2026-12-03T10:20:57.078Z
+           状态: opened
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/merge_requests/5
+        3. MR#4 Draft: feat: [m-main] 新增 adversarial-cr 对抗式 CR skill
+           时间: 2026-12-03T09:59:25.482Z
+           状态: opened
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/merge_requests/4
+    • publish_platform/web/team-knowledge           提交:   1  MR:  1  Commit评论:  0  MR评论:  0 分支:knowledge/convention-entry-filter (+22 / -2)
+      提交记录（按时间倒序）：
+        1. 78b309b0  docs: 写入规范补入库筛选：只收读代码得不到的经验，单仓决策走 ADR
+           时间: 2026-12-03T03:53:36.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-knowledge/-/commit/78b309b01b27596c8d0538be1a7dc586a9cb50f1
+           分支: knowledge/convention-entry-filter
+      MR记录（按时间倒序）：
+        1. MR#26 docs: 写入规范补入库筛选：只收读代码得不到的经验，单仓决策走 ADR
+           时间: 2026-12-03T11:53:37.810Z
+           状态: opened
+           链接: http://lf.git.oa.mt/publish_platform/web/team-knowledge/-/merge_requests/26
+
+用户: fengdiwang
+  识别: fengdi.wang@moonton.com
+  出现过的名字: fengdiwang
+  总提交    : 9 次
+  总新增/删除: +245 / -222
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 9
+  按项目分布:
+    • publish_platform/ad_bi/bi_cockpit             提交:   9  MR:  0  Commit评论:  0  MR评论:  0 分支:fengdi/main/esports (+245 / -222)
+      提交记录（按时间倒序）：
+        1. 98ab8f97  m-7166427916[赛事]修复查询问题
+           时间: 2026-12-03T21:22:00.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/bi_cockpit/-/commit/98ab8f97c20c61f74219ab581f375a1eb9ea4fa6
+           分支: fengdi/main/esports
+        2. 0e1e5a26  m-7166427916[赛事]修复查询问题
+           时间: 2026-12-03T21:01:03.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/bi_cockpit/-/commit/0e1e5a26d59c01a8394d2da9a8dd97eddca2cb02
+           分支: fengdi/main/esports
+        3. 2153451e  m-7166427916[赛事]修复查询问题
+           时间: 2026-12-03T20:52:52.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/bi_cockpit/-/commit/2153451ec3c885c77113bb5569b94818ffae971c
+           分支: fengdi/main/esports
+        4. 9b17581b  m-7166427916[赛事]修复查询问题
+           时间: 2026-12-03T20:38:48.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/bi_cockpit/-/commit/9b17581bb6adfed75bb550a588d60b3d55276719
+           分支: fengdi/main/esports
+        5. 0b77d843  m-7166427916[赛事]修复查询问题
+           时间: 2026-12-03T20:16:41.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/bi_cockpit/-/commit/0b77d8432a4e4e125acdf733077e7f16c5725163
+           分支: fengdi/main/esports
+        6. ebdc010c  m-7166427916[赛事]修复查询问题
+           时间: 2026-12-03T19:42:31.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/bi_cockpit/-/commit/ebdc010c07d546aaef867c1828ff1bd8c3e8857c
+           分支: fengdi/main/esports
+        7. 83c95568  m-7166427916[赛事]修复查询问题
+           时间: 2026-12-03T14:48:31.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/bi_cockpit/-/commit/83c95568cc8f2287510643dbacd5140592259375
+           分支: fengdi/main/esports
+        8. 03ee61d6  m-7166427916[赛事]修复查询问题
+           时间: 2026-12-03T13:55:40.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/bi_cockpit/-/commit/03ee61d6f2788057e7a7d1c589cbf24825107b29
+           分支: fengdi/main/esports
+        9. aa467c2b  m-7166427916[赛事]修复查询问题
+           时间: 2026-12-03T11:39:35.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/bi_cockpit/-/commit/aa467c2b35584dfd5313515a233557cca6193cb5
+           分支: fengdi/main/esports
+
+用户: 郑淼(Miao)
+  识别: miaozheng@moonton.com
+  出现过的名字: miao, 郑淼(Miao)
+  总提交    : 5 次
+  总新增/删除: +40 / -15
+  Merge Requests: 3 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 8
+  按项目分布:
+    • msdk/rispari/server/report                    提交:   5  MR:  3  Commit评论:  0  MR评论:  0 分支:develop, feat/event_source_m-7191573905, master, pre, test (+40 / -15)
+      提交记录（按时间倒序）：
+        1. 24588a20  Merge branch 'feat/event_source_m-7191573905' into develop
+           时间: 2026-12-03T15:44:01.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/report/-/commit/24588a2074a16ed64328640b9f5ab36e9f4f1d59
+           分支: develop
+        2. d6f687d5  feat(report): 上报日志新增 event_source 事件来源字段
+           时间: 2026-12-03T15:42:38.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/report/-/commit/d6f687d5b89f744a11f6b2708ea9698ef33dddc1
+           分支: develop, feat/event_source_m-7191573905, master, pre, test
+        3. aef54d75  Merge branch 'feat/event_source_m-7191573905' into 'master'
+           时间: 2026-12-03T07:52:38.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/report/-/commit/aef54d7505fa22655d3ef7a6d1c1e97202fbcc79
+           分支: master
+        4. cf3dcf90  Merge branch 'feat/event_source_m-7191573905' into 'pre'
+           时间: 2026-12-03T07:46:00.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/report/-/commit/cf3dcf90f45e3539047a435006a5401fc3786652
+           分支: pre
+        5. 05ef25a2  Merge branch 'feat/event_source_m-7191573905' into 'test'
+           时间: 2026-12-03T07:45:04.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/report/-/commit/05ef25a2398209c313c9f4dc4a35d98b31c79a95
+           分支: test
+      MR记录（按时间倒序）：
+        1. MR#81 feat(report): 上报日志新增 event_source 事件来源字段
+           时间: 2026-12-03T07:45:48.545Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/report/-/merge_requests/81
+        2. MR#80 feat(report): 上报日志新增 event_source 事件来源字段
+           时间: 2026-12-03T07:44:35.585Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/report/-/merge_requests/80
+        3. MR#79 feat(report): 上报日志新增 event_source 事件来源字段
+           时间: 2026-12-03T07:43:14.982Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/report/-/merge_requests/79
+
+用户: 黄锦(jin)
+  识别: jinhuang01@moonton.com
+  出现过的名字: 黄锦, 黄锦(jin)
+  总提交    : 5 次
+  总新增/删除: +365 / -410
+  Merge Requests: 3 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 8
+  按项目分布:
+    • publish_platform/web/theta                    提交:   5  MR:  3  Commit评论:  0  MR评论:  0 分支:f-7182045248-farm-phase7-image-protocol-1127, main, test (+365 / -410)
+      提交记录（按时间倒序）：
+        1. 267848fb  fix: 修复图片产出分区标题圆角 f-7182045248
+           时间: 2026-12-03T16:00:21.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/267848fb2d3f9e4adf840defb7fe5a3e07892458
+           分支: f-7182045248-farm-phase7-image-protocol-1127, main, test
+        2. 44e8e132  fix: 撤回详情错误分类并补齐列表补录和排版批次前缀 f-7182045248
+           时间: 2026-12-03T12:09:39.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/44e8e13247c3a56a8b4d6c830c4a960bbafb3bec
+           分支: f-7182045248-farm-phase7-image-protocol-1127, main, test
+        3. 5c1c72b0  Merge branch 'f-7182045248-farm-phase7-image-protocol-1127' into 'main'
+           时间: 2026-12-03T11:27:07.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/5c1c72b083580397deb61d13a597a198327e8d67
+           分支: main
+        4. 2840ad28  Merge branch 'f-7182045248-farm-phase7-image-protocol-1127' into 'test'
+           时间: 2026-12-03T10:58:18.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/2840ad28f594b92416f0e7d23a10919144a11486
+           分支: test
+        5. ca00f368  Merge branch 'f-7182045248-farm-phase7-image-protocol-1127' into 'test'
+           时间: 2026-12-03T04:13:24.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/ca00f368142ebb4105add500184c86a6e4da1f80
+           分支: test
+      MR记录（按时间倒序）：
+        1. MR#373 fix: 修复图片产出分区标题圆角 f-7182045248
+           时间: 2026-12-03T10:58:13.187Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/merge_requests/373
+        2. MR#372 fix: 7期-作业详情页 功能反馈零散优化 f-7182045248
+           时间: 2026-12-03T10:16:10.892Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/merge_requests/372
+        3. MR#371 fix: 列表补录和排版批次前缀 f-7182045248
+           时间: 2026-12-03T04:13:04.886Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/merge_requests/371
+
+用户: 曾凡单(Suzy)
+  识别: suzyzeng@moonton.com
+  出现过的名字: suzyzeng, 曾凡单(Suzy)
+  总提交    : 6 次
+  总新增/删除: +925 / -14
+  Merge Requests: 1 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 7
+  按项目分布:
+    • publish_platform/ad_bi/gms_ad_bi_cn           提交:   6  MR:  1  Commit评论:  0  MR评论:  0 分支:feature/m-7165427692_switch_realtimeTable_4rule, main (+925 / -14)
+      提交记录（按时间倒序）：
+        1. f5916b5e  Merge branch 'main' into feature/m-7165427692_switch_realtimeTable_4rule
+           时间: 2026-12-03T22:43:10.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/f5916b5e0b53e8c1db7b4644bf536c67affb279f
+           分支: feature/m-7165427692_switch_realtimeTable_4rule
+        2. 01e00680  m-7165427692，add skills
+           时间: 2026-12-03T22:42:22.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/01e00680d1793f7eb97cc661d4aa7e0de33dab81
+           分支: feature/m-7165427692_switch_realtimeTable_4rule
+        3. 27e109b2  Merge branch 'feature/m-7165427692_switch_realtimeTable_4rule' into 'main'
+           时间: 2026-12-03T11:33:50.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/27e109b2ac01d698f01c14bd809ab649a7e2c453
+           分支: feature/m-7165427692_switch_realtimeTable_4rule, main
+        4. e63a4334  m-7165427692，fix_cn_rule_realtime_customdim
+           时间: 2026-12-03T19:15:43.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/e63a433456ce5f8b6cfefe1ab2e81884701001f0
+           分支: feature/m-7165427692_switch_realtimeTable_4rule, main
+        5. 64879dbf  Merge branch 'main' into feature/m-7165427692_switch_realtimeTable_4rule
+           时间: 2026-12-03T19:15:09.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/64879dbfcff2529a619f9dac08a48c00897ac134
+           分支: feature/m-7165427692_switch_realtimeTable_4rule, main
+        6. fd52026c  m-7165427692 fix: 兼容国服预警通用实时自定义维度
+           时间: 2026-12-03T19:10:56.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/fd52026c3721c1ddb10fc918e14089dcf1df90e6
+           分支: feature/m-7165427692_switch_realtimeTable_4rule, main
+      MR记录（按时间倒序）：
+        1. MR#190 m-7165427692 fix: 兼容国服预警通用实时自定义维度
+           时间: 2026-12-03T11:16:26.960Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/merge_requests/190
+
+用户: jiangcheng
+  识别: chengjiang@moonton.com
+  出现过的名字: jiangcheng, 姜承(JoJo)
+  总提交    : 5 次
+  总新增/删除: +1,127 / -487
+  Merge Requests: 2 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 7
+  按项目分布:
+    • publish_platform/web/team-knowledge           提交:   3  MR:  1  Commit评论:  0  MR评论:  0 分支:codex/team-knowledge-submodule-principles (+134 / -13)
+      提交记录（按时间倒序）：
+        1. ebe86aa7  docs: 将知识回流技能归入国服广告项目
+           时间: 2026-12-03T18:06:23.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-knowledge/-/commit/ebe86aa75a9bf827c155e6166b64341868710da8
+           分支: codex/team-knowledge-submodule-principles
+        2. 3ce5a569  docs: 收录团队知识回流技能
+           时间: 2026-12-03T18:05:36.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-knowledge/-/commit/3ce5a569dc676043e9c9afc9e66f438a0e79f4a0
+           分支: codex/team-knowledge-submodule-principles
+        3. c6206c74  docs: 补充团队知识库 submodule 使用原则
+           时间: 2026-12-03T18:01:08.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-knowledge/-/commit/c6206c74d663beda963d0e3bf32bbd7c3f4f69e3
+           分支: codex/team-knowledge-submodule-principles
+      MR记录（按时间倒序）：
+        1. MR#25 docs: 收录团队知识回流技能
+           时间: 2026-12-03T10:05:51.407Z
+           状态: opened
+           链接: http://lf.git.oa.mt/publish_platform/web/team-knowledge/-/merge_requests/25
+    • publish_platform/web/gams_ad_in               提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:2.1.0_7170696110, main (+993 / -474)
+      提交记录（按时间倒序）：
+        1. c6fba699  m-7170696110 feat(material): 素材单条移动与标签编辑 批量操作抽公共反馈
+           时间: 2026-12-03T14:26:33.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_in/-/commit/c6fba699d3d5175ea044c6b2e194abe5d519c1d3
+           分支: 2.1.0_7170696110, main
+        2. b894789b  Merge branch '2.1.0_7170696110' into 'main'
+           时间: 2026-12-03T06:34:53.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_in/-/commit/b894789b719b4e3a9c445339649cc9b99132cafb
+           分支: main
+      MR记录（按时间倒序）：
+        1. MR#338 m-7170696110 feat(material): 素材单条移动与标签编辑 批量操作抽公共反馈
+           时间: 2026-12-03T06:27:31.242Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_in/-/merge_requests/338
+
+用户: 解薇(cheryl)
+  识别: cherylxie@moonton.com
+  出现过的名字: cherylxie, 解薇(cheryl)
+  总提交    : 4 次
+  总新增/删除: +3,698 / -1,168
+  Merge Requests: 2 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 6
+  按项目分布:
+    • publish_platform/ad_bi/nuwa_alg_server        提交:   4  MR:  2  Commit评论:  0  MR评论:  0 分支:master (+3,698 / -1,168)
+      提交记录（按时间倒序）：
+        1. 2b52fd05  Merge branch 'codex/task-short-transactions' into 'master'
+           时间: 2026-12-03T11:53:54.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/commit/2b52fd05022033b74ba08605cc573c7cda8f11ee
+           分支: master
+        2. ac6cbd68  m-7182163018, fix(tasks): 用短事务认领和写回任务，释放外部调用期间的 MySQL 行锁
+           时间: 2026-12-03T19:52:26.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/commit/ac6cbd687109d425aad337520b1b65cd607a80d4
+           分支: master
+        3. 8157000f  Merge branch 'codex/remove-post-logo-verification' into 'master'
+           时间: 2026-12-03T10:07:56.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/commit/8157000ff755c6ea66f1e06a85674320f73811f8
+           分支: master
+        4. 97c50c6f  m-7182163018, fix(layout): 按本地去标触发残留修复并保留合成图
+           时间: 2026-12-03T18:07:13.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/commit/97c50c6f11af3c1ef925211c31fb4c8167fd8352
+           分支: master
+      MR记录（按时间倒序）：
+        1. MR#236 m-7182163018, fix(tasks): 用短事务认领和写回任务，释放外部调用期间的 MySQL 行锁
+           时间: 2026-12-03T11:53:42.319Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/merge_requests/236
+        2. MR#235 m-7182163018, fix(layout): 按本地去标触发残留修复并保留合成图
+           时间: 2026-12-03T10:07:54.133Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/merge_requests/235
+
+用户: kurokyma
+  识别: kurokyma@moonton.com
+  出现过的名字: kurokyma
+  总提交    : 6 次
+  总新增/删除: +574 / -111
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 6
+  按项目分布:
+    • msdk/rispari/sdk/iOS                          提交:   6  MR:  0  Commit评论:  0  MR评论:  0 分支:dev_m3_only_web (+574 / -111)
+      提交记录（按时间倒序）：
+        1. 307e9880  修复 iOS SDK 和 Demo 编译警告
+           时间: 2026-12-03T16:46:23.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/iOS/-/commit/307e988069840c1d2aae9eb43d5ab5bf074c7866
+           分支: dev_m3_only_web
+        2. 32680b36  更新 iOS Demo 的默认设备字段名
+           时间: 2026-12-03T15:45:19.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/iOS/-/commit/32680b369cdacddcae113e64cea96a903b068309
+           分支: dev_m3_only_web
+        3. 050224d8  为 iOS 埋点上报添加事件来源字段
+           时间: 2026-12-03T15:33:45.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/iOS/-/commit/050224d879fff3fc134df21cd66a58f572250a99
+           分支: dev_m3_only_web
+        4. 9d23e93d  修复满意度评价卡的解决状态图标
+           时间: 2026-12-03T15:06:18.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/iOS/-/commit/9d23e93d7ea3820c2e56433256a0464fc1be8a19
+           分支: dev_m3_only_web
+        5. ff7a58de  完善 iOS 工单详情与原生卡片曝光埋点
+           时间: 2026-12-03T14:32:49.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/iOS/-/commit/ff7a58de60b2da0ecca8e6af4c65e378cdccf950
+           分支: dev_m3_only_web
+        6. 742dc1c3  对齐 iOS 工单引导卡点击埋点
+           时间: 2026-12-03T12:22:58.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/iOS/-/commit/742dc1c3fda082e62b3fa544d54e420158540bc7
+           分支: dev_m3_only_web
+
+用户: rambohu1
+  识别: rambohu1@moonton.com
+  出现过的名字: rambohu1
+  总提交    : 6 次
+  总新增/删除: +986 / -284
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 6
+  按项目分布:
+    • msdk/rispari/sdk/Android                      提交:   5  MR:  0  Commit评论:  0  MR评论:  0 分支:dev_m3_only_web (+830 / -119)
+      提交记录（按时间倒序）：
+        1. 37991362  fix(http): 调整设备标识字段来源 [M3-develop-50] -m 7106923210
+           时间: 2026-12-03T17:43:57.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/Android/-/commit/37991362a074db5bacb8d2fd7e02ce13c41bda41
+           分支: dev_m3_only_web
+        2. fee1d468  fix(http): 补齐 H101 默认网络类型 [M3-develop-50] -m 7106923210
+           时间: 2026-12-03T16:26:42.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/Android/-/commit/fee1d468a348753de98195d508a3160ab3cf6d76
+           分支: dev_m3_only_web
+        3. 42d2bded  feat(report): 区分原生与 Web 埋点来源 [M3-develop-50] -m 7106923210
+           时间: 2026-12-03T15:34:05.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/Android/-/commit/42d2bded19aa4cc4493a87666061db9452331479
+           分支: dev_m3_only_web
+        4. 919ee7de  fix(unity): 修正Web接入示例并对齐交付说明 [M3-develop-48] -m 7106923210
+           时间: 2026-12-03T13:58:21.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/Android/-/commit/919ee7dec24883ba1211a96ced3d49b3627f441a
+           分支: dev_m3_only_web
+        5. 633fdf07  fix: 完善Demo扩展参数及客诉历史与转人工文案 -m 7106923210
+           时间: 2026-12-03T11:26:31.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/Android/-/commit/633fdf07f542c581ba3d5fc5a2194d703e3e0a0e
+           分支: dev_m3_only_web
+    • msdk/rispari/sdk/Docs                         提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:master (+156 / -165)
+      提交记录（按时间倒序）：
+        1. 69d883f5  docs(android): 更新Unity Web接入与宿主配置说明 [M3-develop-48] -m 7106923210
+           时间: 2026-12-03T13:58:52.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/Docs/-/commit/69d883f5e7c267da44b77cd3e7ea2ce23d5220d8
+           分支: master
+
+用户: 吴超伟(Chaowei)
+  识别: chaoweiwu@moonton.com
+  出现过的名字: 吴超伟(Chaowei)
+  总提交    : 6 次
+  总新增/删除: +634 / -127
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 6
+  按项目分布:
+    • publish_platform/mt_publish_crawler           提交:   6  MR:  0  Commit评论:  0  MR评论:  0 分支:master (+634 / -127)
+      提交记录（按时间倒序）：
+        1. 31758c1c  m-7144241416 素材抓取扩大范围
+           时间: 2026-12-03T22:24:57.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/mt_publish_crawler/-/commit/31758c1c61ab306c86d7be64790620a94812fb88
+           分支: master
+        2. e8fc1961  m-7144241416 素材抓取扩大范围
+           时间: 2026-12-03T22:23:35.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/mt_publish_crawler/-/commit/e8fc19612343db33bf8a070d0fa5c389071d11d4
+           分支: master
+        3. c41c102b  m-6840380278 appstore 海外tos双写
+           时间: 2026-12-03T22:22:43.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/mt_publish_crawler/-/commit/c41c102be3a51f4e0753217d1747c124d938f216
+           分支: master
+        4. 5a775020  m-6840380278 appstore 海外tos双写
+           时间: 2026-12-03T22:22:07.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/mt_publish_crawler/-/commit/5a7750209587e0c309640fb29dac2ffb22ac64f0
+           分支: master
+        5. 6c674843  m-7173077095 onesight 飞书报警优化
+           时间: 2026-12-03T14:23:13.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/mt_publish_crawler/-/commit/6c67484332e72d07d20aeb362bb269ff3219a928
+           分支: master
+        6. 1c2cba0f  m-7173077095 onesight 海外tos 双写
+           时间: 2026-12-03T12:04:35.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/mt_publish_crawler/-/commit/1c2cba0f88fa8053a711925e29ecc3d7fe56b9ef
+           分支: master
+
+用户: 黄奎元(Kedour)
+  识别: kedourhuang@moonton.com
+  出现过的名字: 黄奎元(Kedour)
+  总提交    : 3 次
+  总新增/删除: +0 / -0
+  Merge Requests: 3 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 6
+  按项目分布:
+    • publish_tools/nanana2                         提交:   3  MR:  3  Commit评论:  0  MR评论:  0 分支:master 
+      提交记录（按时间倒序）：
+        1. 19298fe7  Merge branch 'codex/gpt-image-backup-recovery' into 'master'
+           时间: 2026-12-03T13:41:08.000+00:00
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/commit/19298fe7850e8e6b649add1ff00c7dd4d1d93a6b
+           分支: master
+        2. df06126b  Merge branch 'codex/gpt-image-backup-recovery' into 'master'
+           时间: 2026-12-03T08:05:34.000+00:00
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/commit/df06126b6ecd166d2291bd6c6813b45f02c746b3
+           分支: master
+        3. 3c91dde0  Merge branch 'codex/gpt-image-backup-recovery' into 'master'
+           时间: 2026-12-03T04:35:01.000+00:00
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/commit/3c91dde060b5a2857181a345ee01528d5af30841
+           分支: master
+      MR记录（按时间倒序）：
+        1. MR#345 pi seeda
+           时间: 2026-12-03T13:37:35.775Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/merge_requests/345
+        2. MR#344 语音输入
+           时间: 2026-12-03T08:02:01.242Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/merge_requests/344
+        3. MR#343 Codex/gpt image backup recovery
+           时间: 2026-12-03T04:31:26.236Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/merge_requests/343
+
+用户: leowan
+  识别: leowan@moonton.com
+  出现过的名字: leowan
+  总提交    : 5 次
+  总新增/删除: +1,903 / -381
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 5
+  按项目分布:
+    • msdk/rispari/web/im-agent                     提交:   5  MR:  0  Commit评论:  0  MR评论:  0 分支:main-vip-v4-m-7172000688 (+1,903 / -381)
+      提交记录（按时间倒序）：
+        1. 040770f0  fix(vip): 补齐审批项目头并解析 JSON 回调 m-7172000688
+           时间: 2026-12-03T18:13:10.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/040770f0151ac70f9851d4a27401ad800ae3e16d
+           分支: main-vip-v4-m-7172000688
+        2. 8817660b  fix(vip): 对齐 OpenID 审批共享链接契约 m-7172000688
+           时间: 2026-12-03T17:44:32.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/8817660b7afdb99060ec1cc5fbcc052232c66d35
+           分支: main-vip-v4-m-7172000688
+        3. d8570e43  fix(vip): 移除导出结果页倒计时和关闭逻辑 m-7172000688
+           时间: 2026-12-03T17:12:33.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/d8570e434754b22e42a0350b990822990ab59b0d
+           分支: main-vip-v4-m-7172000688
+        4. 3e9226eb  feat(vip): 新增独立登录的 OpenID 导出审批结果页 m-7172000688
+           时间: 2026-12-03T16:44:52.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/3e9226eb60856f53c07b01c6e6a741d11cd7e318
+           分支: main-vip-v4-m-7172000688
+        5. b0ac395e  fix(vip): 修复任务批量操作栏窄栏按钮错位 m-7172000688
+           时间: 2026-12-03T14:46:01.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-agent/-/commit/b0ac395ef3253ee40b478f1671ffced0421df853
+           分支: main-vip-v4-m-7172000688
+
+用户: 祁杰(Jacky)
+  识别: jackyqi@moonton.com
+  出现过的名字: jackyqi, 祁杰(Jacky)
+  总提交    : 4 次
+  总新增/删除: +523 / -90
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 1 条
+  总活动量   : 5
+  按项目分布:
+    • publish_platform/web/front-metrics            提交:   3  MR:  0  Commit评论:  0  MR评论:  0 分支:main (+523 / -90)
+      提交记录（按时间倒序）：
+        1. bd4c3a42  hulk: Odin OAuth (Device Flow) 认证，替代 24h 过期 cookie token
+           时间: 2026-12-03T15:01:08.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/front-metrics/-/commit/bd4c3a42c522b0d74b83f3d3ec4a73aba24b9b92
+           分支: main
+        2. 8921bc0f  deploy: front-metrics 20261203-1-amd64（看板"昨日"模式）
+           时间: 2026-12-03T10:24:53.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/front-metrics/-/commit/8921bc0f04bb48b51e138fd026f2471708fc3111
+           分支: main
+        3. 8ad25df7  看板新增"昨日"模式：顶部快捷切换，整屏查看昨日全天 PV/UV/错误/访问明细
+           时间: 2026-12-03T10:23:33.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/front-metrics/-/commit/8ad25df7742414a683cfd65b65c1a4b9795108cf
+           分支: main
+    • publish_platform/web/team-skills              提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:main 
+      提交记录（按时间倒序）：
+        1. 9f159848  Merge branch 'feat/install-knowledge-skills' into 'main'
+           时间: 2026-12-03T14:51:01.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/commit/9f159848402a54c66f7530d117f368113f5eaa02
+           分支: main
+    • publish_platform/web/gams_ad_bi_in            提交:   0  MR:  0  Commit评论:  0  MR评论:  1 
+      MR评论记录：
+        1. 祁杰(Jacky): 这个是啥？
+           MR#: 677 (Draft: docs: 添加 Atlas 排查导航 m-7148316629)
+           时间: 2026-12-03T07:55:25.912Z
+           链接: 
+
+用户: kedoury
+  识别: 70516964+kedoury@users.noreply.github.com
+  出现过的名字: kedoury
+  总提交    : 4 次
+  总新增/删除: +17,194 / -5,892
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 4
+  按项目分布:
+    • publish_tools/nanana2                         提交:   4  MR:  0  Commit评论:  0  MR评论:  0 分支:codex/gpt-image-backup-recovery, master (+17,194 / -5,892)
+      提交记录（按时间倒序）：
+        1. 04b46e33  pi seeda
+           时间: 2026-12-03T20:41:11.000+08:00
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/commit/04b46e339777fbb890f986b39410d0efeeba502d
+           分支: codex/gpt-image-backup-recovery, master
+        2. 09843255  语音输入
+           时间: 2026-12-03T16:00:34.000+08:00
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/commit/09843255966e188306b49e6ac24e29a0162113e6
+           分支: codex/gpt-image-backup-recovery, master
+        3. 0dada92c  pi
+           时间: 2026-12-03T12:30:24.000+08:00
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/commit/0dada92c6433568b9aa501ebadce64f0e1692d12
+           分支: codex/gpt-image-backup-recovery, master
+        4. b8fad4b3  clade5.5
+           时间: 2026-12-03T11:45:13.000+08:00
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/commit/b8fad4b3ebb22fa281698f8dd26fa2d58bc2f9d3
+           分支: codex/gpt-image-backup-recovery, master
+
+用户: 覃亮(Daniel)
+  识别: danielqin@moonton.com
+  出现过的名字: danielqin, 覃亮(Daniel)
+  总提交    : 2 次
+  总新增/删除: +14,474 / -86
+  Merge Requests: 1 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 3
+  按项目分布:
+    • publish_platform/ad_bi/fuxi-go                提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:master, rdtest-1127-fuxigo-qianyi-ql (+14,474 / -86)
+      提交记录（按时间倒序）：
+        1. 9792f7ed  M2-5~8 广告/素材/资源 API + fake 实现，M2 渠道适配层收官
+           时间: 2026-12-03T11:51:49.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/fuxi-go/-/commit/9792f7ed2725b5969a21fb72670e7d162539e371
+           分支: master, rdtest-1127-fuxigo-qianyi-ql
+        2. a9de714c  M6 任务引擎全部落地：引擎核心（原子抢占/重试退避/孤儿回收/优雅停机）+ 队列路由 + Kafka SPI 消费（7 个订阅路由 + inbox 幂等）+ ref30/31/32 账号级聚合骨架 + scheduler
+           时间: 2026-12-03T16:46:17.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/fuxi-go/-/commit/a9de714c0d1346dcabedc8650fa76018c612426a
+           分支: rdtest-1127-fuxigo-qianyi-ql
+      MR记录（按时间倒序）：
+        1. MR#4 M1 平台底座 + M2 渠道适配层
+           时间: 2026-12-03T03:54:47.595Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/fuxi-go/-/merge_requests/4
+
+用户: Dylan
+  识别: dylandu@moonton.com
+  出现过的名字: Dylan
+  总提交    : 3 次
+  总新增/删除: +11 / -3
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 3
+  按项目分布:
+    • publish_platform/ad_bi/data                   提交:   3  MR:  0  Commit评论:  0  MR评论:  0 分支:feature_cn_vip_data_m-7099777299, feature_overseas_did_m-7131966339 (+11 / -3)
+      提交记录（按时间倒序）：
+        1. 271eb2b7  Merge branch 'master' into feature_cn_vip_data_m-7099777299
+           时间: 2026-12-03T13:31:33.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/271eb2b7fd539ee5a4ee3d6376516b52da3ea754
+           分支: feature_cn_vip_data_m-7099777299
+        2. 11deca80  m-7131966339: change zgame login wrong idfa to empty
+           时间: 2026-12-03T11:08:49.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/11deca8079a89263ce7a11155d061d18d1adc0ff
+           分支: feature_overseas_did_m-7131966339
+        3. c76f20b5  Merge branch 'master' into feature_overseas_did_m-7131966339
+           时间: 2026-12-03T10:39:40.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/c76f20b55575ef1ff46dec871013d8df2f0904e5
+           分支: feature_overseas_did_m-7131966339
+
+用户: Willem
+  识别: willemwang@moonton.com
+  出现过的名字: Willem
+  总提交    : 3 次
+  总新增/删除: +2,858 / -377
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 3
+  按项目分布:
+    • publish_platform/ad_bi/data                   提交:   3  MR:  0  Commit评论:  0  MR评论:  0 分支:feature_cn_vip_data_m-7099777299 (+2,858 / -377)
+      提交记录（按时间倒序）：
+        1. 8c32233e  fix(ec): write JSON snapshots through Hive partition metadata
+           时间: 2026-12-03T00:25:36.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/8c32233e1c627d86073b05b7832795c109cf668a
+           分支: feature_cn_vip_data_m-7099777299
+        2. fd1241fd  fix(runtime): retain permission alerts and support Python 3.7 clients
+           时间: 2026-12-03T00:25:23.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/fd1241fd98a5e06363777249f2ff888392f881f0
+           分支: feature_cn_vip_data_m-7099777299
+        3. 6075614c  feat(adjust): collect daily Parquet snapshots and transform cohorts in Spark
+           时间: 2026-12-03T00:24:58.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/6075614c829a07dfc032bc1ebb43c16341162649
+           分支: feature_cn_vip_data_m-7099777299
+
+用户: 王聪(Wilson)
+  识别: wilsonwang1@moonton.com
+  出现过的名字: 王聪(Wilson)
+  总提交    : 2 次
+  总新增/删除: +92 / -0
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 2
+  按项目分布:
+    • publish_platform/ad_bi/fuxi-go                提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:master 
+      提交记录（按时间倒序）：
+        1. 64bcb6e6  Merge branch 'rdtest-1127-fuxigo-qianyi-ql' into 'master'
+           时间: 2026-12-03T04:04:09.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/fuxi-go/-/commit/64bcb6e6c61bb7a072b6e22b9a5b2bbe1f768f95
+           分支: master
+    • publish_platform/atlas                        提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:codex/bi-cn-istio-routing, codex/bi-cn-routing, master (+92 / -0)
+      提交记录（按时间倒序）：
+        1. 4d908fe3  Initial commit
+           时间: 2026-12-03T02:57:55.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/commit/4d908fe3b78b786cce2c971e4a26b7fb0c78f583
+           分支: codex/bi-cn-istio-routing, codex/bi-cn-routing, master
+
+用户: kaisun@moonton.com
+  识别: kaisun@moonton.com
+  出现过的名字: kaisun@moonton.com
+  总提交    : 1 次
+  总新增/删除: +259 / -82
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 1
+  按项目分布:
+    • publish_platform/fuxi                         提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:m-7170696110-素材上传管理 (+259 / -82)
+      提交记录（按时间倒序）：
+        1. 57bb1238  m-7170696110-素材上传页管理
+           时间: 2026-12-03T14:58:18.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/fuxi/-/commit/57bb123860f420e1f1f9c6b07d1002fc67488210
+           分支: m-7170696110-素材上传管理
+
+用户: 张芮萍(Ruiping)
+  识别: ruipingzhang@moonton.com
+  出现过的名字: 张芮萍(Ruiping)
+  总提交    : 1 次
+  总新增/删除: +0 / -0
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 1
+  按项目分布:
+    • publish_platform/web/gams_ad_bi_in            提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:main 
+      提交记录（按时间倒序）：
+        1. aaeb3f37  Merge branch 'feat/m-7165860483' into 'main'
+           时间: 2026-12-03T12:07:48.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_bi_in/-/commit/aaeb3f3702708453e2208242740709b6ac38a6b6
+           分支: main
+
+----------------------------------------------------------------------------------------------------
+共统计到 28 位活跃用户
