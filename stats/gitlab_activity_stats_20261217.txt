@@ -1,0 +1,1034 @@
+
+====================================================================================================
+最近 24 小时用户活动统计（不使用强制别名映射）
+====================================================================================================
+
+用户: 王景宏(Ceilf)
+  识别: ceilfwang@moonton.com
+  出现过的名字: ceilfwang, 王景宏(Ceilf)
+  总提交    : 25 次
+  总新增/删除: +18,695 / -933
+  Merge Requests: 2 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 27
+  按项目分布:
+    • publish_platform/web/team-harness             提交:  24  MR:  1  Commit评论:  0  MR评论:  0 分支:main (+18,666 / -921)
+      提交记录（按时间倒序）：
+        1. b4b65f47  Merge branch 'feat/engine-core' into 'main'
+           时间: 2026-12-17T08:47:23.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/b4b65f47cf05b21d80a0eafa9f5f4333882e2ec0
+           分支: main
+        2. c122ddb4  fix: [m-main] 纳入续跑解封至收尾保护区、完善双--input脱敏并同步ADR 0003
+           时间: 2026-12-17T00:38:34.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/c122ddb44aa41e07e99cf06d17270038de7a1210
+           分支: main
+        3. e2d34f64  fix: [m-main] 保持续跑准备期收件封口、自愈事件流尾部、按消息ID严格补记与锁内持久化未回收PGID
+           时间: 2026-12-17T00:23:46.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/e2d34f64eecbc0eab8343dee9bbd6258034d29cf
+           分支: main
+        4. fe3d7845  fix: [m-main] 加固终态收件封口、迟到事件幂等恢复、全局日志路径脱敏与未回收进程组保护
+           时间: 2026-12-16T23:27:47.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/fe3d78450aa554029d6bf0d426d8f548c94858dd
+           分支: main
+        5. 6b62f29d  chore: [m-main] 忽略 macOS .DS_Store 文件
+           时间: 2026-12-16T23:00:00.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/6b62f29dbe11ae0efd99b771c9f1b8e2f21bbaff
+           分支: main
+        6. dfe3289e  fix: [m-main] 加固终态提交点与归档清理边界、全局日志输入脱敏、onFail原子落盘及真实冒烟断言
+           时间: 2026-12-16T22:59:34.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/dfe3289e2c6c0cd734eb9a866e56aa7657e8275c
+           分支: main
+        7. b555a9e0  fix: [m-main] 精确判定 agy 嵌套错误结果事件并补齐 finalizeRun 全阶段异常收尾与锁释放
+           时间: 2026-12-16T22:27:32.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/b555a9e0d6aead97577068058df441d85b779c2b
+           分支: main
+        8. 17b1c2e2  test: [m-main] 真实 CLI 冒烟脚本与打包验证
+           时间: 2026-12-16T22:04:49.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/17b1c2e27fb910a1dec5cb61c326980fa2d36b01
+           分支: main
+        9. 61ebd45d  feat: [m-main] 原子封口收尾与 start、resume、send、list 子命令
+           时间: 2026-12-16T21:53:58.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/61ebd45dcffbe5a0e3f3a6c2fd1130d561ebc1cc
+           分支: main
+       10. 0cf0cfd2  feat: [m-main] 引擎节点循环、因果输入确认与流转
+           时间: 2026-12-16T21:43:15.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/0cf0cfd2d805e8e8fb49f1eb873cd23bb5f584a3
+           分支: main
+       11. fea4fecd  fix: [m-main] 保护无状态非空现场与绝对工作目录、修复关闭后续轮及回调时序
+           时间: 2026-12-16T21:37:12.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/fea4fecd3a085d8249d18670c1f25f33d12297dd
+           分支: main
+       12. 04008672  fix: [m-main] 收口stdout无结束事件EOF挂起、归档无索引预留保护与封口异常回滚
+           时间: 2026-12-16T21:18:43.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/04008672f924450a628cf4cca18ed1b28ca39a8c
+           分支: main
+       13. 43b3aeeb  fix: [m-main] 补齐stdout半关闭末行刷新、moveToHome归属核验与钩子监管异常透传
+           时间: 2026-12-16T21:05:46.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/43b3aeeb3eb5277f5fe5bbf6e31e980661f966f3
+           分支: main
+       14. d1dfab6d  fix: [m-main] 加固归档收件箱封口与归属核验、背压写失败解锁、进程组监管防覆盖与软链提示词
+           时间: 2026-12-16T20:38:29.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/d1dfab6d8c105fb99fa9282e6c8a154f33ea4ab8
+           分支: main
+       15. d44b3154  feat: [m-main] claude、agy、codex 三种 agent 适配器与协议防竞态
+           时间: 2026-12-16T20:20:06.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/d44b3154c9e6dc2cb58b557ea180b89220505500
+           分支: main
+       16. 75eecd3b  feat: [m-main] 提示词组装、环境日志探测与受管钩子
+           时间: 2026-12-16T20:13:08.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/75eecd3b947201dbc699bbff53a28505d14a13e1
+           分支: main
+       17. fa1f1165  feat: [m-main] 节点结果文件的读取与校验
+           时间: 2026-12-16T19:58:47.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/fa1f11651909b38f0efee25d7f0fd236522a253b
+           分支: main
+       18. 057a10e1  feat: [m-main] 运行存储、串行破锁孤儿回收与原子目录搬移
+           时间: 2026-12-16T19:57:18.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/057a10e142d0c47bebd8d939313ca4c91e0fa738
+           分支: main
+       19. 51e91b79  fix: [m-main] 固定首次观察收件身份、收口流取消竞态与Proxy异常归一化
+           时间: 2026-12-16T19:40:54.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/51e91b79ecc895f1ff0a29163563e1499462fcd9
+           分支: main
+       20. 49867b88  fix: [m-main] 消除启动前终止与登记异常死锁、收件箱提交点误报与重复归档
+           时间: 2026-12-16T19:32:48.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/49867b885ec9812fd09790f4edea4fbdcfae5ba9
+           分支: main
+       21. 2852d4b7  fix: [m-main] 加固受管进程EMFILE与提前终止竞态、收件箱硬链接发布及清单读取容错
+           时间: 2026-12-16T19:26:13.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/2852d4b7262821890d0b7f56c2df2095348576db
+           分支: main
+       22. 1c81a1c7  fix: [m-main] 收件箱符号链接与I/O容错、受管进程同步异常及配置AST键校验
+           时间: 2026-12-16T19:14:59.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/1c81a1c7de95f0a2390459b81f8a7b322a255c21
+           分支: main
+       23. 1e511323  feat: [m-main] POSIX 受管进程组启动、异步 stdin 确认与进程组回收
+           时间: 2026-12-16T18:54:48.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/1e51132359a71ac0c193aafa16219c750dcb2c14
+           分支: main
+       24. c381f931  feat: [m-main] 内置内容安全物化与可原子封口收件箱
+           时间: 2026-12-16T08:11:52.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/commit/c381f931ac26155eabb4500151e780d237d583dd
+           分支: main
+      MR记录（按时间倒序）：
+        1. MR#8 feat: [m-main] 实现 team-harness (th) 工作流引擎核心与 CLI 子命令
+           时间: 2026-12-17T08:47:19.200Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/team-harness/-/merge_requests/8
+    • publish_platform/web/team-skills              提交:   1  MR:  1  Commit评论:  0  MR评论:  0 分支:feat/team-harness-skill, main (+29 / -12)
+      提交记录（按时间倒序）：
+        1. 51c14aef  fix: [m-main] 修复 macOS Bash 3.2 下紧邻中文标点的 shell 变量展开报错
+           时间: 2026-12-16T19:29:40.000-08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/commit/51c14aef7739b3bdc0b4892135a3ce1efb9e70ba
+           分支: feat/team-harness-skill, main
+      MR记录（按时间倒序）：
+        1. MR#14 fix: [m-main] 修复 macOS Bash 3.2 下紧邻中文标点的 shell 变量展开报错
+           时间: 2026-12-17T03:29:42.520Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/merge_requests/14
+
+用户: 徐腾飞(Tengfei)
+  识别: tengfeixu@moonton.com
+  出现过的名字: tengfeixu, 徐腾飞(Tengfei)
+  总提交    : 21 次
+  总新增/删除: +3,677 / -1,929
+  Merge Requests: 4 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 25
+  按项目分布:
+    • msdk/rispari/server/admin-gateway             提交:   9  MR:  2  Commit评论:  0  MR评论:  0 分支:feature/form-engine-m-7199230169, master (+1,565 / -347)
+      提交记录（按时间倒序）：
+        1. 3b128f2d  feat(REQ-7199230169): 按展示答案回显提交详情并补齐原版本字段名称和附件地址
+           时间: 2026-12-17T20:02:27.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/3b128f2da335d275d2452383356e134829f465ba
+           分支: feature/form-engine-m-7199230169
+        2. 39582645  Merge branch 'master' into feature/form-engine-m-7199230169
+           时间: 2026-12-17T17:00:28.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/39582645f9b023dd1a0d44220c622b2daa5d398a
+           分支: feature/form-engine-m-7199230169
+        3. 783f3466  Merge branch 'feature/common-1210' into 'master'
+           时间: 2026-12-17T08:55:36.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/783f3466d6609c14a0e7f839961afcad0cd74928
+           分支: feature/form-engine-m-7199230169, master
+        4. 2aaf8083  fix(REQ-7199230169): 发布和文案修改提交后异步组装并发送版本快照
+           时间: 2026-12-17T16:50:11.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/2aaf808366c3075a4351b11d32e4dfcb3ca58e43
+           分支: feature/form-engine-m-7199230169
+        5. 0ad9f511  fix(REQ-7199230169): 修复文案和引用冗余键，复用版本锁并优化提交记录查询
+           时间: 2026-12-17T15:56:50.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/0ad9f51153607d3f11a3238de377cc095b681257
+           分支: feature/form-engine-m-7199230169
+        6. 9228187d  feat(REQ-7199230169): 版本冗余表单键，文案和引用冗余版本键
+           时间: 2026-12-17T15:43:58.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/9228187dd880c0f52690d9217df24676b7385038
+           分支: feature/form-engine-m-7199230169
+        7. 27c89fb6  feat(REQ-7199230169): 管理端仅返回能力业务字段，版本同步保留完整调用契约
+           时间: 2026-12-17T12:15:48.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/27c89fb689a3b1b34eeca1e289f64f6fb33f5326
+           分支: feature/form-engine-m-7199230169
+        8. 2d03cabd  feat(REQ-7199230169): 表单列表返回 form_key 并支持关键词匹配表单 ID
+           时间: 2026-12-17T11:52:49.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/2d03cabd838b3cbf16a0a49733a9db3553d02979
+           分支: feature/form-engine-m-7199230169
+        9. d721277c  feat(REQ-7199230169): 表单键和版本键统一使用六位小写 Base36 字符串
+           时间: 2026-12-17T11:40:07.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/commit/d721277cd2a86ba18085db12efa05f98b52acc72
+           分支: feature/form-engine-m-7199230169
+      MR记录（按时间倒序）：
+        1. MR#875 feat(REQ-7199230169): 表单配置引擎
+           时间: 2026-12-17T06:44:47.525Z
+           状态: opened
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/875
+        2. MR#874 Feature/common 1210
+           时间: 2026-12-17T06:39:11.978Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-gateway/-/merge_requests/874
+    • msdk/rispari/server/docs                      提交:  10  MR:  1  Commit评论:  0  MR评论:  0 分支:feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master (+2,112 / -1,582)
+      提交记录（按时间倒序）：
+        1. 120038d2  Merge branch 'feature/form-engine-m-7199230169' into 'master'
+           时间: 2026-12-17T12:17:34.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/120038d2714aaaa58f922c905af02d8bcd6e438a
+           分支: feature/REQ-EMAIL-COMPLAINT-design, master
+        2. fe733600  feat(REQ-7199230169): 更新提交详情 RPC 协议、展示答案映射与 Form-H21 契约
+           时间: 2026-12-17T20:02:09.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/fe7336008ef2d7e654e7a45e6f87259a82ccbe54
+           分支: feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master
+        3. 1fb9cf88  docs(REQ-7199230169): 移除表单发布登记并还原 M1 交付提案
+           时间: 2026-12-17T17:10:43.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/1fb9cf88f9f60091ff7455bc362b943fbed9f827
+           分支: feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master
+        4. c3abedb7  docs(REQ-7199230169): 将表单管理端 21 个接口独立登记为 v0.4.0 契约包
+           时间: 2026-12-17T16:57:59.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/c3abedb7efbe70f90c157478ef4cec27ec49d524
+           分支: feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master
+        5. ae6fd6ee  docs(REQ-7199230169): 业务提交后异步组装实时版本快照
+           时间: 2026-12-17T16:46:15.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/ae6fd6eeff8c8faf801291f304af20019b71b574
+           分支: feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master
+        6. 23f25def  docs(REQ-7199230169): 明确冗余键修复、锁定版本复用及提交记录查询规则
+           时间: 2026-12-17T15:51:32.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/23f25defffff6cf80ee1d8d6f6543879dd969a9d
+           分支: feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master
+        7. 1e62a695  docs(REQ-7199230169): 明确表单与版本冗余键的写入和回填规则
+           时间: 2026-12-17T15:43:49.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/1e62a695aac74d80b0ada6f8666e6ccc18e9b56f
+           分支: feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master
+        8. c5777cd4  docs(REQ-7199230169): 明确外部能力调用配置与管理端业务字段范围
+           时间: 2026-12-17T12:15:48.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/c5777cd40d294428b10a84e1d7e7d30ddd715c4f
+           分支: feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master
+        9. 4aac6bfc  docs(REQ-7199230169): 表单列表返回表单键并支持按名称或表单 ID 模糊查询
+           时间: 2026-12-17T11:52:48.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/4aac6bfc78326ed8cf318caee811441862fee8ee
+           分支: feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master
+       10. 1bbe7376  docs(REQ-7199230169): 统一表单键与版本键为六位 Base36 字符串
+           时间: 2026-12-17T11:32:19.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/1bbe7376a7372c6d5a7b632573f4b80837963dba
+           分支: feature/REQ-EMAIL-COMPLAINT-design, feature/form-engine-m-7199230169, master
+      MR记录（按时间倒序）：
+        1. MR#1120 Feature/form engine m 7199230169
+           时间: 2026-12-17T08:47:28.089Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/merge_requests/1120
+    • msdk/rispari/server/im-scheduler              提交:   1  MR:  1  Commit评论:  0  MR评论:  0 分支:master 
+      提交记录（按时间倒序）：
+        1. 5bfaf124  Merge branch 'fix/MR255-CONFLICT-master' into 'master'
+           时间: 2026-12-17T08:24:01.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-scheduler/-/commit/5bfaf124e874adffb31db7199c1b68c4331d7f6a
+           分支: master
+      MR记录（按时间倒序）：
+        1. MR#255 Feature/common 1210
+           时间: 2026-12-17T06:38:03.194Z
+           状态: closed
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-scheduler/-/merge_requests/255
+    • msdk/rispari/server/im-logic                  提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:master 
+      提交记录（按时间倒序）：
+        1. c16f110e  Merge branch 'feature/common-1210-clean' into 'master'
+           时间: 2026-12-17T08:55:44.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-logic/-/commit/c16f110ecd9687cebd5fa8ca343598ebc8edac76
+           分支: master
+
+用户: 田雪健(Storm)
+  识别: stormtian@moonton.com
+  出现过的名字: 田雪健(Storm)
+  总提交    : 12 次
+  总新增/删除: +2,633 / -628
+  Merge Requests: 4 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 16
+  按项目分布:
+    • publish_platform/ad_bi/gms_ad_bi_cn           提交:  12  MR:  4  Commit评论:  0  MR评论:  0 分支:m-7204132682, main (+2,633 / -628)
+      提交记录（按时间倒序）：
+        1. 7b8c18be  m-7204132682 对齐订阅推送权限并保留接收人数据校验
+           时间: 2026-12-17T22:28:45.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/7b8c18beaf382b979d1e57315fc50f0781b958d4
+           分支: m-7204132682, main
+        2. 8bdd12bd  m-7204132682 兼容巨量实时自定义维度主体缺省并对齐预警权限
+           时间: 2026-12-17T19:31:58.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/8bdd12bdd5ba9b2f9ddbaee1dd849eb4d4c973fa
+           分支: m-7204132682, main
+        3. 8e3975ef  m-7204132682 修复巨量实时元数据探测阻断启动
+           时间: 2026-12-17T18:29:29.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/8e3975efc095177387ccb6bd2fcc996450923077
+           分支: m-7204132682, main
+        4. 7c2dd56e  Merge branch 'm-7204132682' into 'main'
+           时间: 2026-12-17T09:56:45.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/7c2dd56ed4b25ca23ef5bab8040b0494af2884b0
+           分支: m-7204132682, main
+        5. 757bda7e  m-7204132682 修复巨量实时评审问题并补齐元数据迁移
+           时间: 2026-12-17T17:49:38.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/757bda7e6f810bd5a201b1c703e2a8f56f98e051
+           分支: m-7204132682, main
+        6. 17201cdb  Merge branch 'main' of lf.git.oa.mt:publish_platform/ad_bi/gms_ad_bi_cn into m-7204132682
+           时间: 2026-12-17T16:52:25.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/17201cdbe41b1da6f38930f115651bd7219ea579
+           分支: m-7204132682, main
+        7. 5fbf714b  m-7204132682 为 SQL 需求目录补充名称
+           时间: 2026-12-17T13:23:11.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/5fbf714bbbed7ac713467963365b94b0f6a0c2f0
+           分支: m-7204132682, main
+        8. a111c172  m-7204132682 按需求 ID 归档 SQL 脚本
+           时间: 2026-12-17T13:19:09.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/a111c172faa51a6b5b9bda5fa4b3b0a4236e1705
+           分支: m-7204132682, main
+        9. 973a7617  m-7204132682 按有效绑定展示缺省指标库并支持普通离线标识
+           时间: 2026-12-17T11:21:52.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/973a7617f5f681bb6a5201cb17c7edd7976725a5
+           分支: m-7204132682, main
+       10. f6b623d7  Merge branch 'm-7204132682' into 'main'
+           时间: 2026-12-17T14:29:40.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/f6b623d77e21a07b2a4fee460a1d1fb6d341fabc
+           分支: main
+       11. 58fb7f0b  Merge branch 'm-7204132682' into 'main'
+           时间: 2026-12-17T11:33:42.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/58fb7f0be27587b74e967e6ca0b16ccefe96a9f6
+           分支: main
+       12. af1a4284  Merge branch 'm-7204132682' into 'main'
+           时间: 2026-12-17T10:40:18.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/af1a42842ef2511a34af3e0471e2de9def913f63
+           分支: main
+      MR记录（按时间倒序）：
+        1. MR#225 m-7204132682 对齐订阅推送权限并保留接收人数据校验
+           时间: 2026-12-17T14:29:21.711Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/merge_requests/225
+        2. MR#224 m-7204132682 兼容巨量实时自定义维度主体缺省并对齐预警权限
+           时间: 2026-12-17T11:33:03.123Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/merge_requests/224
+        3. MR#223 m-7204132682 修复巨量实时元数据探测阻断启动
+           时间: 2026-12-17T10:30:27.265Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/merge_requests/223
+        4. MR#222 m-7204132682 支持巨量广告实时分析后端
+           时间: 2026-12-17T09:56:31.665Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/merge_requests/222
+
+用户: 黄锦(jin)
+  识别: jinhuang01@moonton.com
+  出现过的名字: 黄锦, 黄锦(jin)
+  总提交    : 10 次
+  总新增/删除: +0 / -0
+  Merge Requests: 5 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 15
+  按项目分布:
+    • publish_platform/web/theta                    提交:  10  MR:  5  Commit评论:  0  MR评论:  0 分支:codex/prompt-polish-reliability-20261210, main, main-merge-1217 
+      提交记录（按时间倒序）：
+        1. 66e483e8  Merge branch 'codex/farm-video-latency-1213' into 'main'
+           时间: 2026-12-17T09:13:46.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/66e483e82cd183bc9d7f2dfba594d48de8c5717a
+           分支: codex/prompt-polish-reliability-20261210, main
+        2. 0b534b1b  Merge branch 'codex/seedance-vital-1215' into 'main'
+           时间: 2026-12-17T09:13:09.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/0b534b1b692de953063e66bd37f548ab40df40bb
+           分支: codex/prompt-polish-reliability-20261210, main
+        3. 36ff717c  Merge branch 'main-merge-1217' into 'main'
+           时间: 2026-12-17T09:07:40.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/36ff717c2ce12e01cfc01e910a2c9087fef979f5
+           分支: codex/prompt-polish-reliability-20261210, main
+        4. 8b911649  Merge branch 'm-7181973681-highlight-tagging-1215' into 'main-merge-1217'
+           时间: 2026-12-17T06:46:49.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/8b911649865d73e0b67e0cec6f61442bc64e4abe
+           分支: codex/prompt-polish-reliability-20261210, main, main-merge-1217
+        5. 2eeaa823  Merge branch 'm-7181973681-farm-staging-name-stem-1211' into main-merge-1217
+           时间: 2026-12-17T14:44:26.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/2eeaa8236fbbd6886e7b0c7db0273c4befa86645
+           分支: codex/prompt-polish-reliability-20261210, main, main-merge-1217
+        6. 09580f2c  Merge branch 'm-7181973681-farm-staging-list-1209' into 'main-merge-1217'
+           时间: 2026-12-17T06:40:00.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/09580f2ce1960f270e6e2af4bd09b80fd47d8fe0
+           分支: codex/prompt-polish-reliability-20261210, main, main-merge-1217
+        7. c1febf3b  Merge branch 'f-7181973681-df-ad-result-1211' into 'main-merge-1217'
+           时间: 2026-12-17T06:38:53.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/c1febf3b53bc0aaf13efc3296b6ca9ffa39d0967
+           分支: codex/prompt-polish-reliability-20261210, main, main-merge-1217
+        8. b3d7bcfd  Merge branch 'codex/prompt-polish-reliability-20261210' into 'main'
+           时间: 2026-12-17T09:36:15.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/b3d7bcfd71f63e128fd8cddaad324f3964dd9321
+           分支: main
+        9. 8bb069a1  Merge remote-tracking branch 'origin/codex/prompt-polish-reliability-20261210'
+           时间: 2026-12-17T17:32:28.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/8bb069a1a84d028c56bf79ed2ead09cd5f166eb1
+           分支: main
+       10. 70405507  Merge branch 'codex/video-text-tag-1215' into main
+           时间: 2026-12-17T17:23:53.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/704055078c836f37f7b017bd704243cb379d50fc
+           分支: main
+      MR记录（按时间倒序）：
+        1. MR#423 feat: 新增图片视频公共待传区&功能优化 m-7181973681
+           时间: 2026-12-17T07:11:56.369Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/merge_requests/423
+        2. MR#422 feat: 高光工作流复用电影短剧前置补标逻辑 m-7181973681
+           时间: 2026-12-17T06:43:20.798Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/merge_requests/422
+        3. MR#421 feat: 统一图片和视频待传区保存主名 m-7181973681
+           时间: 2026-12-17T06:41:03.518Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/merge_requests/421
+        4. MR#420 feat: 新增视频公共待传区 m-7181973681
+           时间: 2026-12-17T06:39:42.907Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/merge_requests/420
+        5. MR#419 fix: 修复广告结果自动检测与通知 f-7181973681
+           时间: 2026-12-17T06:38:43.081Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/merge_requests/419
+
+用户: jiangding
+  识别: jiangding@moonton.com
+  出现过的名字: jiangding, 丁江(jiang)
+  总提交    : 12 次
+  总新增/删除: +4,247 / -2,897
+  Merge Requests: 1 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 13
+  按项目分布:
+    • msdk/rispari/server/docs                      提交:  11  MR:  0  Commit评论:  0  MR评论:  0 分支:feature/REQ-FORM-ENGINE-IM-LOGIC-design, v1-form-m-7205418455-20261210 (+3,944 / -2,627)
+      提交记录（按时间倒序）：
+        1. ee796578  m-m, docs(v1-form-m-7205418455-20261210): GetFormEntryParamsRequest 新增 is_gen 参数（true 时返回 submission_id）；runtime/GetFormConfig 不返回 submission_id，同步协议/流程/示例文档
+           时间: 2026-12-17T15:06:47.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/ee79657839c95a3d7b9cf0192f67414f3a5525e8
+           分支: feature/REQ-FORM-ENGINE-IM-LOGIC-design, v1-form-m-7205418455-20261210
+        2. 841df280  m-m, docs(v1-form-m-7205418455-20261210): 补充 RPC header 透传约定（im-logic/player-gateway → im-form，headers map[string][]string，必传 client_ip）并同步协议 proto/各流程文档
+           时间: 2026-12-17T14:24:20.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/841df280116578ac6dd954116968088cecf00185
+           分支: feature/REQ-FORM-ENGINE-IM-LOGIC-design, v1-form-m-7205418455-20261210
+        3. 42f04c33  m-m, docs(v1-form-m-7205418455-20261210): 图 9 端到端时序收敛为外部参与者（Redis/MongoDB 按 im-form 内部组件折叠），同步 18 §5.7 文本
+           时间: 2026-12-17T14:16:24.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/42f04c333ffcfd844c96cba66aeea3a7eb52acf5
+           分支: feature/REQ-FORM-ENGINE-IM-LOGIC-design, v1-form-m-7205418455-20261210
+        4. 1ecb9df4  m-m, docs(v1-form-m-7205418455-20261210): 图 9 端到端时序补充 ①–㉝ 序号与纵向时序引导，同步 18 §5.7 时序文本
+           时间: 2026-12-17T14:11:14.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/1ecb9df4e53bb13a0b5d76b695bed05e86e036cc
+           分支: feature/REQ-FORM-ENGINE-IM-LOGIC-design, v1-form-m-7205418455-20261210
+        5. 8f946563  m-m, docs(v1-form-m-7205418455-20261210): 校准表单入口链路：ListFormOptions 改为 im-logic RPC 调用，新增 GetFormEntryParams 读取 entry_params 并预发 submission_id，同步图 9/阶段总览/协议与 C09 文档
+           时间: 2026-12-17T13:28:52.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/8f9465638cd7cbe53de579caff6f9a58a7e1465a
+           分支: feature/REQ-FORM-ENGINE-IM-LOGIC-design, v1-form-m-7205418455-20261210
+        6. c356a663  m-m, docs(im-form): 对齐 newest 单 key / 7xxxx 错误码 / 限流键 / schema_hash 服务端生成与同步串行语义；补充 FormFollowUpService 多语言数据生成方法（content.texts → body_text_i18n/title_i18n/key_i18n/TEXT/IMAGE）与可选 card 配置
+           时间: 2026-12-17T23:02:41.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/c356a663d03e137269ec647a3557d3e1f4442073
+           分支: v1-form-m-7205418455-20261210
+        7. 5fe39f8a  m-m, docs(im-form): 删除 submission-id 发号 HTTP API（仅保留 RPC 供 im-logic）；对齐 JSON 示例与字段表/代码块格式；详情参数补充 version_key；同步 im-logic RPC 协议
+           时间: 2026-12-17T22:14:12.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/5fe39f8a4c373759c64648925294870f020a5a4e
+           分支: v1-form-m-7205418455-20261210
+        8. 4048131f  m-m, docs(im-form): 修复 answer_extend value 为 string[] 并重写转化；删除 FormEntryBizExtend.extra；对齐 MR1121 最新（无 config/render_type，issue_category 空返回 11103）
+           时间: 2026-12-17T21:53:07.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/4048131f5c0700ae53adc660d4a627fe0f49b60e
+           分支: v1-form-m-7205418455-20261210
+        9. 877c00d3  m-m, docs(im-form): answer_extend 转化方法与 type 枚举、schema_hash 业务含义，移除 RPC header map 改用 client_ip 参数并补齐 version_key
+           时间: 2026-12-17T20:55:39.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/877c00d3fbb8dfbf81edff776221b0b56a7ddc3a
+           分支: v1-form-m-7205418455-20261210
+       10. f7d20246  m-m, docs(im-form): 对齐管理端提交记录查询与展示字段口径（移除 extend、修正 formList 数据源与 answer_extend 对应关系）
+           时间: 2026-12-17T20:42:03.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/f7d202461348f1df70f16df22eff8b584664cfee
+           分支: v1-form-m-7205418455-20261210
+       11. c6287151  m-m, docs(im-form): 对齐 im-logic FormFollowUpService RPC 契约与表单答案多 type 结构
+           时间: 2026-12-17T20:30:51.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/c6287151476209c7743d289f51ed612a0b4a5acc
+           分支: v1-form-m-7205418455-20261210
+    • msdk/rispari/server/im-form                   提交:   1  MR:  1  Commit评论:  0  MR评论:  0 分支:v1-form-m-7205418455-20261210 (+303 / -270)
+      提交记录（按时间倒序）：
+        1. b739f649  refactor: form_id 统一替换为字符串 form_key（form-config 写 RPC/缓存 key/频控 key/测试）
+           时间: 2026-12-17T14:38:41.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-form/-/commit/b739f649045154681212d2a3127fbb31cfa31228
+           分支: v1-form-m-7205418455-20261210
+      MR记录（按时间倒序）：
+        1. MR#1 feat: 移植指标上报/trace 链路与 game-data 对接，补齐对抗与 e2e 测试
+           时间: 2026-12-17T12:11:33.554Z
+           状态: opened
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-form/-/merge_requests/1
+
+用户: 李铭骏(Mingjun)
+  识别: mingjunli@moonton.com
+  出现过的名字: 李铭骏(Mingjun)
+  总提交    : 8 次
+  总新增/删除: +4,748 / -2,380
+  Merge Requests: 4 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 12
+  按项目分布:
+    • msdk/rispari/server/docs                      提交:   5  MR:  2  Commit评论:  0  MR评论:  0 分支:feature/REQ-EMAIL-COMPLAINT-design, feature/REQ-FORM-ENGINE-IM-LOGIC-design (+4,748 / -2,380)
+      提交记录（按时间倒序）：
+        1. ecb9621d  docs(REQ-EMAIL-COMPLAINT): 按任务样式合并邮件客诉设计分册
+           时间: 2026-12-17T21:46:22.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/ecb9621d74637a2fa0a5cef269ffa3bb09d4fee6
+           分支: feature/REQ-EMAIL-COMPLAINT-design
+        2. 94a72eb4  docs(REQ-EMAIL-COMPLAINT): 建立邮件客诉需求设计目录
+           时间: 2026-12-17T20:46:31.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/94a72eb497ed37e7c47a3459f3b22ca4194edc60
+           分支: feature/REQ-EMAIL-COMPLAINT-design
+        3. 097547d3  docs(REQ-FORM-ENGINE-IM-LOGIC): 结果卡仅传内容字段；工单配置改由 im-logic 直读配置表构建
+           时间: 2026-12-17T21:35:04.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/097547d36c03998b400f765450a4580f84378cdc
+           分支: feature/REQ-FORM-ENGINE-IM-LOGIC-design
+        4. 42f35e27  docs(REQ-FORM-ENGINE-IM-LOGIC): v1.1 评审优化补充系统身份改造、错误码、附件与系统消息细节
+           时间: 2026-12-17T19:59:07.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/42f35e2763d6fa01ded2d5ab4d9bd2f11879467c
+           分支: feature/REQ-FORM-ENGINE-IM-LOGIC-design
+        5. 70667c9c  docs(REQ-FORM-ENGINE-IM-LOGIC): 新增表单引擎消息服务侧设计文档
+           时间: 2026-12-17T19:03:38.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/commit/70667c9cf547517cd180591fdb59ef53014c9101
+           分支: feature/REQ-FORM-ENGINE-IM-LOGIC-design
+      MR记录（按时间倒序）：
+        1. MR#1122 docs(REQ-EMAIL-COMPLAINT): 建立邮件客诉需求设计目录
+           时间: 2026-12-17T12:48:28.731Z
+           状态: opened
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/merge_requests/1122
+        2. MR#1121 docs(REQ-FORM-ENGINE-IM-LOGIC): 新增表单引擎消息服务侧设计文档
+           时间: 2026-12-17T12:00:35.208Z
+           状态: opened
+           链接: http://lf.git.oa.mt/msdk/rispari/server/docs/-/merge_requests/1121
+    • msdk/rispari/server/admin-ws-gateway          提交:   1  MR:  1  Commit评论:  0  MR评论:  0 分支:master 
+      提交记录（按时间倒序）：
+        1. 0b06640e  Merge branch 'feature/common-1210' into 'master'
+           时间: 2026-12-17T08:27:10.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-ws-gateway/-/commit/0b06640e6c6a7095806334b407409d51203fa1dd
+           分支: master
+      MR记录（按时间倒序）：
+        1. MR#161 chore(SYNC-FIX-BRANCH-BASELINE-GUARD-1216)
+           时间: 2026-12-17T08:27:04.674Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/admin-ws-gateway/-/merge_requests/161
+    • msdk/rispari/server/im-scheduler              提交:   1  MR:  1  Commit评论:  0  MR评论:  0 分支:fix/MR255-CONFLICT-master, master 
+      提交记录（按时间倒序）：
+        1. 3dbed0cb  Merge remote-tracking branch 'origin/master' into fix/MR255-CONFLICT-master
+           时间: 2026-12-17T16:21:31.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-scheduler/-/commit/3dbed0cbae34164ccf29256fc062b0c378c9f94b
+           分支: fix/MR255-CONFLICT-master, master
+      MR记录（按时间倒序）：
+        1. MR#256 Master
+           时间: 2026-12-17T08:19:18.654Z
+           状态: closed
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-scheduler/-/merge_requests/256
+    • msdk/rispari/server/player-gateway            提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:master 
+      提交记录（按时间倒序）：
+        1. 0ed85a7a  Merge branch 'feature/common-1210' into 'master'
+           时间: 2026-12-17T08:27:26.000+00:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/player-gateway/-/commit/0ed85a7a2df7799bb3d954b5833cc9ac735c0f24
+           分支: master
+
+用户: 田元林(Candy)
+  识别: candytian@moonton.com
+  出现过的名字: candytian, 田元林(Candy)
+  总提交    : 6 次
+  总新增/删除: +5 / -3
+  Merge Requests: 2 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 8
+  按项目分布:
+    • publish_platform/web/cockpit                  提交:   6  MR:  2  Commit评论:  0  MR评论:  0 分支:feat/m-7171977573, main, release/362 (+5 / -3)
+      提交记录（按时间倒序）：
+        1. 9b034fcb  Merge branch 'main' into feat/m-7171977573
+           时间: 2026-12-17T14:49:46.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/9b034fcb9d66aee050c853d2b12b7b0e75cf3a2d
+           分支: feat/m-7171977573, main
+        2. 7e6dd344  Merge branch 'release/362' into feat/m-7171977573
+           时间: 2026-12-17T11:33:26.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/7e6dd3447923e6d4c8f60bc69af4a45119969623
+           分支: feat/m-7171977573, main, release/362
+        3. 451eae86  chore: m-7171977573 版本号升至 3.62.2
+           时间: 2026-12-17T11:26:30.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/451eae86ae40c63bf02eefd816039b8968fc6da2
+           分支: feat/m-7171977573, main, release/362
+        4. a14fb42b  fix: m-7171977573 饼图图例点击不再筛选扇区
+           时间: 2026-12-17T11:24:50.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/a14fb42bdb6dbf0ffd90646e1ae66e7277eae6ac
+           分支: feat/m-7171977573, main, release/362
+        5. 76a046a2  Merge branch 'feat/m-7171977573' into 'main'
+           时间: 2026-12-17T06:50:05.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/76a046a2aba818009dd04b04447561ae8838363d
+           分支: main
+        6. 49921c08  Merge branch 'feat/m-7171977573' into 'release/362'
+           时间: 2026-12-17T03:34:01.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/commit/49921c08badf7970d332c7d96d37c6ac04cf8b23
+           分支: release/362
+      MR记录（按时间倒序）：
+        1. MR#883 fix: m-7171977573 饼图图例点击不再筛选扇区
+           时间: 2026-12-17T03:31:14.645Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/merge_requests/883
+        2. MR#882 fix: m-7171977573 竞品旭日图图例点击不再筛选扇区
+           时间: 2026-12-17T03:27:32.973Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/cockpit/-/merge_requests/882
+
+用户: 解薇(cheryl)
+  识别: cherylxie@moonton.com
+  出现过的名字: cherylxie, 解薇(cheryl)
+  总提交    : 5 次
+  总新增/删除: +1,891 / -159
+  Merge Requests: 2 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 7
+  按项目分布:
+    • publish_platform/ad_bi/nuwa_alg_server        提交:   5  MR:  2  Commit评论:  0  MR评论:  0 分支:master (+1,891 / -159)
+      提交记录（按时间倒序）：
+        1. 7c085ef4  Merge branch 'codex/layout-image-format-suffix' into 'master'
+           时间: 2026-12-17T09:12:04.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/commit/7c085ef4214e65dea7e46b0344fdeec9e84068c3
+           分支: master
+        2. 6890bca3  m-7182163018, Merge remote-tracking branch 'origin/master' into codex/layout-image-format-suffix
+           时间: 2026-12-17T17:11:41.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/commit/6890bca30b95eda2ecb799625f10ab095d82a148
+           分支: master
+        3. f1909f81  m-7182163018, fix(layout): 按图片实际编码设置排版临时文件后缀
+           时间: 2026-12-17T17:01:50.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/commit/f1909f816269cfb248a09645517768a937a1f937
+           分支: master
+        4. 8a9df192  Merge branch 'codex/isolate-image-job-pods' into 'master'
+           时间: 2026-12-17T06:49:44.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/commit/8a9df192769e934c885ff47751df2c280ed9d39d
+           分支: master
+        5. 6bf14720  m-7182163018, fix(k8s): prevent image worker pods from matching alg-server service
+           时间: 2026-12-17T14:46:56.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/commit/6bf147200bf1c2ec88e272251c7526d1d70c7175
+           分支: master
+      MR记录（按时间倒序）：
+        1. MR#257 Codex/layout image format suffix
+           时间: 2026-12-17T09:11:58.997Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/merge_requests/257
+        2. MR#256 m-7182163018, fix(k8s): prevent image worker pods from matching alg-server service
+           时间: 2026-12-17T06:49:39.851Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/nuwa_alg_server/-/merge_requests/256
+
+用户: tito
+  识别: titoxu@moonton.com
+  出现过的名字: tito
+  总提交    : 7 次
+  总新增/删除: +561 / -462
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 7
+  按项目分布:
+    • msdk/rispari/web/im-docs                      提交:   7  MR:  0  Commit评论:  0  MR评论:  0 分支:main (+561 / -462)
+      提交记录（按时间倒序）：
+        1. 9e9ab8b9  docs(form): 按需求编号归档动态表单文档及契约 m-7199230169
+           时间: 2026-12-17T16:54:26.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-docs/-/commit/9e9ab8b98b19c315c8ba68de9244e24568882a9c
+           分支: main
+        2. a26520d8  docs(form): 在仓库首页和 M3 汇总动态表单文档与契约入口 m-7199230169
+           时间: 2026-12-17T16:52:09.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-docs/-/commit/a26520d85620a2a5b7739f2eb37bcf2fd10ab497
+           分支: main
+        3. f7cd897f  docs(form): 确认后台名称只读与数据源失败整页重试 m-7199230169
+           时间: 2026-12-17T16:16:16.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-docs/-/commit/f7cd897fb07c6b831b5e72d22fa612886e3fe3ef
+           分支: main
+        4. 8c392bdf  docs(form): 复核三方差异并明确 WebView 新旧页面共存 m-7199230169
+           时间: 2026-12-17T15:57:45.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-docs/-/commit/8c392bdf3ddaa3d8c958c65eae88c8f7c1977fc0
+           分支: main
+        5. 64630cd5  docs(form): 对照新版原型纠正结束结果与步骤配置差异 m-7199230169
+           时间: 2026-12-17T15:31:15.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-docs/-/commit/64630cd53085c4080f1db300cc2081e324ec0cbe
+           分支: main
+        6. ec093e73  docs(form): 确认本期不做机翻，按飞书统一提交与记录验收范围 m-7199230169
+           时间: 2026-12-17T15:22:48.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-docs/-/commit/ec093e7369991ae0eef11e84aaebb9b2ae536bd0
+           分支: main
+        7. 5f413a39  docs(form): 按 12 月 17 日设计和 21 项接口重排动态表单方案与实施计划 m-7199230169
+           时间: 2026-12-17T15:18:24.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/web/im-docs/-/commit/5f413a391ed4a77bd6907b7e4e44980133eb53a3
+           分支: main
+
+用户: 李孔权(Levir)
+  识别: levirli@moonton.com
+  出现过的名字: likongquan, 李孔权(Levir)
+  总提交    : 3 次
+  总新增/删除: +3 / -3
+  Merge Requests: 2 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 5
+  按项目分布:
+    • msdk/push                                     提交:   3  MR:  2  Commit评论:  0  MR评论:  0 分支:feat/aliyun_config, pre-aliyun, test-aliyun (+3 / -3)
+      提交记录（按时间倒序）：
+        1. e7895d64  chore: Doris dsn 切换至阿里云 3.0.40.161:9038
+           时间: 2026-12-17T14:30:02.000+08:00
+           链接: http://lf.git.oa.mt/msdk/push/-/commit/e7895d643749775d59160c7de8e3076bbabe9369
+           分支: feat/aliyun_config, pre-aliyun, test-aliyun
+        2. bf38c718  Merge branch 'feat/aliyun_config' into 'pre-aliyun'
+           时间: 2026-12-17T06:33:57.000+00:00
+           链接: http://lf.git.oa.mt/msdk/push/-/commit/bf38c7185978df66cec338e7f942ef955738bf99
+           分支: pre-aliyun
+        3. 485d6d39  Merge branch 'feat/aliyun_config' into 'test-aliyun'
+           时间: 2026-12-17T06:33:42.000+00:00
+           链接: http://lf.git.oa.mt/msdk/push/-/commit/485d6d39fa5c832c88044af1cd53cf16513d0b7d
+           分支: test-aliyun
+      MR记录（按时间倒序）：
+        1. MR#236 feat(config): prod 配置切换阿里云 MySQL/Redis/DDB 实例
+           时间: 2026-12-17T06:33:55.479Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/push/-/merge_requests/236
+        2. MR#235 feat(config): prod 配置切换阿里云 MySQL/Redis/DDB 实例
+           时间: 2026-12-17T06:33:11.708Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/push/-/merge_requests/235
+
+用户: 曾凡单(Suzy)
+  识别: suzyzeng@moonton.com
+  出现过的名字: suzyzeng, 曾凡单(Suzy)
+  总提交    : 3 次
+  总新增/删除: +163 / -2
+  Merge Requests: 1 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 4
+  按项目分布:
+    • publish_platform/ad_bi/gms_ad_bi_cn           提交:   3  MR:  1  Commit评论:  0  MR评论:  0 分支:feature/m-7174254198_support_sqlInds_4realtime, m-7204132682, main (+163 / -2)
+      提交记录（按时间倒序）：
+        1. dbdc8442  Merge branch 'main' into feature/m-7174254198_support_sqlInds_4realtime
+           时间: 2026-12-17T12:42:14.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/dbdc844264612177e3d14fab148ea09791afdcb1
+           分支: feature/m-7174254198_support_sqlInds_4realtime, m-7204132682, main
+        2. b7c09d33  m-7174254198 fix: 修复二级包名受限时实时 SQL 自定义指标分时趋势查询报错
+           时间: 2026-12-17T12:41:12.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/b7c09d33728be5a9988c0e4a1068296fd5d61cba
+           分支: feature/m-7174254198_support_sqlInds_4realtime, m-7204132682, main
+        3. ab8feae3  Merge branch 'feature/m-7174254198_support_sqlInds_4realtime' into 'main'
+           时间: 2026-12-17T04:42:46.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/commit/ab8feae3cc8513ac705be921dbb710dca6b6b4f7
+           分支: m-7204132682, main
+      MR记录（按时间倒序）：
+        1. MR#221 m-7174254198 fix: 修复二级包名受限时实时 SQL 自定义指标分时趋势查询报错
+           时间: 2026-12-17T04:42:43.627Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/gms_ad_bi_cn/-/merge_requests/221
+
+用户: 祁杰(Jacky)
+  识别: jackyqi@moonton.com
+  出现过的名字: jackyqi, 祁杰(Jacky)
+  总提交    : 3 次
+  总新增/删除: +4 / -4
+  Merge Requests: 1 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 4
+  按项目分布:
+    • publish_platform/web/team-skills              提交:   3  MR:  1  Commit评论:  0  MR评论:  0 分支:feat/team-harness-skill, main (+4 / -4)
+      提交记录（按时间倒序）：
+        1. 2a046e02  Merge branch 'chore/unify-owner-jackyqi' into 'main'
+           时间: 2026-12-17T08:47:32.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/commit/2a046e028e6d09e4c757cba58fc77e467287316d
+           分支: feat/team-harness-skill, main
+        2. 14c58e84  chore: [m-main] 统一将残留的 thankwsx owner 改为 jackyqi
+           时间: 2026-12-17T16:47:37.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/commit/14c58e847c0d7bef367f7464351cba9d6431b290
+           分支: feat/team-harness-skill, main
+        3. 8b4a44f7  Merge branch 'fix/install-bash32-utf8-var-expansion' into 'main'
+           时间: 2026-12-17T03:34:09.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/commit/8b4a44f77c1d8cab56e85aceec3f90e73534266a
+           分支: feat/team-harness-skill, main
+      MR记录（按时间倒序）：
+        1. MR#15 chore: [m-main] 统一将残留的 thankwsx owner 改为 jackyqi
+           时间: 2026-12-17T08:46:52.673Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/team-skills/-/merge_requests/15
+
+用户: ruipingzhang
+  识别: ruipingzhang@moonton.com
+  出现过的名字: ruipingzhang, 张芮萍(Ruiping)
+  总提交    : 3 次
+  总新增/删除: +1,536 / -228
+  Merge Requests: 1 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 4
+  按项目分布:
+    • publish_platform/web/gams_ad_bi_in            提交:   3  MR:  1  Commit评论:  0  MR评论:  0 分支:feat/m-7204132682, main (+1,536 / -228)
+      提交记录（按时间倒序）：
+        1. 89f791de  feat: 实时分析-巨量广告 m-7204132682
+           时间: 2026-12-17T22:33:31.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_bi_in/-/commit/89f791deffffc326661dede753329f5e5e122176
+           分支: feat/m-7204132682, main
+        2. ccc2da91  Merge branch 'feat/m-7204132682' into 'main'
+           时间: 2026-12-17T14:38:51.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_bi_in/-/commit/ccc2da91da5eb4ba47e8015342e759dd1d085109
+           分支: main
+        3. 51a0e99d  feat: version update
+           时间: 2026-12-17T22:35:24.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_bi_in/-/commit/51a0e99d91259b5ee5cd12f3c649f544ddf29092
+           分支: main
+      MR记录（按时间倒序）：
+        1. MR#688 feat: 实时分析-巨量广告 m-7204132682
+           时间: 2026-12-17T14:36:12.412Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_bi_in/-/merge_requests/688
+
+用户: Willem
+  识别: willemwang@moonton.com
+  出现过的名字: Willem
+  总提交    : 3 次
+  总新增/删除: +970 / -10
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 3
+  按项目分布:
+    • publish_platform/ad_bi/data                   提交:   3  MR:  0  Commit评论:  0  MR评论:  0 分支:feature_cn_vip_data_m-7099777299 (+970 / -10)
+      提交记录（按时间倒序）：
+        1. d0070409  feat: expose the Google Play product reporting view
+           时间: 2026-12-17T20:35:15.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/d007040978656a9a14b5c979c9950273344a901a
+           分支: feature_cn_vip_data_m-7099777299
+        2. 88ce1667  deploy: split Google Play collection and Hive registration
+           时间: 2026-12-17T19:41:15.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/88ce16670d9dfe15b045a4c0e8de600643d44119
+           分支: feature_cn_vip_data_m-7099777299
+        3. b6dce6fa  feat: collect Google Play reporting metrics to overseas ODS
+           时间: 2026-12-17T18:21:56.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/b6dce6fad1f45fed29ac043854a3fc51a6b6c178
+           分支: feature_cn_vip_data_m-7099777299
+
+用户: 叶明(Ming)
+  识别: mingye@moonton.com
+  出现过的名字: 叶明(Ming)
+  总提交    : 2 次
+  总新增/删除: +745,024 / -2,841
+  Merge Requests: 1 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 3
+  按项目分布:
+    • publish_platform/ad_bi/data                   提交:   2  MR:  1  Commit评论:  0  MR评论:  0 分支:master (+745,024 / -2,841)
+      提交记录（按时间倒序）：
+        1. a34af3e0  ✨ feat: 新增 OneSight 全量及分平台指标监控和 Hive 与 CK 对账, m-7171977573
+           时间: 2026-12-17T15:29:14.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/a34af3e0d14e045c528a36f0e4f6fa4f2155dbe4
+           分支: master
+        2. 0af991b7  ✨ feat: 同步线上代码, m-7171977573
+           时间: 2026-12-17T14:53:00.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/0af991b7c8c35dae3adda38267d64c6921dcec08
+           分支: master
+      MR记录（按时间倒序）：
+        1. MR#651 Feature cockpit onesight mingye 20261123 m-7171977573
+           时间: 2026-12-17T04:11:41.513Z
+           状态: merged
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/merge_requests/651
+
+用户: leowan
+  识别: leowan@moonton.com
+  出现过的名字: leowan
+  总提交    : 3 次
+  总新增/删除: +3,221 / -302
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 3
+  按项目分布:
+    • msdk/rispari/server/vip                       提交:   3  MR:  0  Commit评论:  0  MR评论:  0 分支:v5-export-m-7210683024 (+3,221 / -302)
+      提交记录（按时间倒序）：
+        1. 55596d44  m-7210683024, [lite] 补充14项待裁定推荐方案与影响
+           时间: 2026-12-17T18:06:35.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/55596d44f5d81aee74b77b18c5a19f3883249c9b
+           分支: v5-export-m-7210683024
+        2. c0851627  m-7210683024, [lite] 回填服务端文档阶段耗时记录
+           时间: 2026-12-17T17:51:52.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/c08516271467c64b26c23804952a7f0577aece91
+           分支: v5-export-m-7210683024
+        3. 3487a62e  m-7210683024, 建立v5站内导出审批服务端设计与任务计划
+           时间: 2026-12-17T17:51:17.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/vip/-/commit/3487a62e6736d685075f379813e72eaf54f23cd0
+           分支: v5-export-m-7210683024
+
+用户: 杜民民(Dylan)
+  识别: dylandu@moonton.com
+  出现过的名字: Dylan, 杜民民(Dylan)
+  总提交    : 2 次
+  总新增/删除: +151 / -110
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 2
+  按项目分布:
+    • publish_platform/ad_bi/data                   提交:   2  MR:  0  Commit评论:  0  MR评论:  0 分支:feature_overseas_did_m-7131966339, master (+151 / -110)
+      提交记录（按时间倒序）：
+        1. 24f309c0  m-7131966339: 优化连接池
+           时间: 2026-12-17T11:00:45.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/24f309c0ca697aa4698f88c9ca63ddf42a4843fa
+           分支: feature_overseas_did_m-7131966339
+        2. 552c5d1c  Merge branch 'feature-cockpit-onesight-mingye-20261123-m-7171977573' into 'master'
+           时间: 2026-12-17T07:30:19.000+00:00
+           链接: http://lf.git.oa.mt/publish_platform/ad_bi/data/-/commit/552c5d1c0abbbb594db6c766c575c5292f2f7e87
+           分支: master
+
+用户: 吴超伟(Chaowei)
+  识别: chaoweiwu@moonton.com
+  出现过的名字: 吴超伟(Chaowei)
+  总提交    : 2 次
+  总新增/删除: +1,722 / -153
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 2
+  按项目分布:
+    • publish_platform/mt_publish_crawler           提交:   2  MR:  0  Commit评论:  0  MR评论:  0 分支:master (+1,722 / -153)
+      提交记录（按时间倒序）：
+        1. 81a48a8a  m-7192107228 tieba爬虫数据双写 yilin
+           时间: 2026-12-17T19:16:29.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/mt_publish_crawler/-/commit/81a48a8a1e205c6a5e84920ed571ee16ce577b74
+           分支: master
+        2. 8409c930  m-7192107228 渠道数据双写 yilin
+           时间: 2026-12-17T18:57:23.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/mt_publish_crawler/-/commit/8409c93005a8b91b8bb699681adeb050dd01d88e
+           分支: master
+
+用户: zhangfan
+  识别: mxlgzhang@moonton.com
+  出现过的名字: zhangfan
+  总提交    : 1 次
+  总新增/删除: +1 / -0
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 1
+  按项目分布:
+    • msdk/rispari/server/qc-reply-audit            提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:codex/v0.2-codexCLi-agent (+1 / -0)
+      提交记录（按时间倒序）：
+        1. 72319cdc  [fix] 恢复质检任务表单的「按 SOP 立即执行」按钮
+           时间: 2026-12-17T11:07:09.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/server/qc-reply-audit/-/commit/72319cdc711974f721d990f00db65cfa5b3f1f61
+           分支: codex/v0.2-codexCLi-agent
+
+用户: code-development
+  识别: group_508_bot8@moonton.com
+  出现过的名字: code-development
+  总提交    : 0 次
+  总新增/删除: +0 / -0
+  Merge Requests: 1 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 1
+  按项目分布:
+    • msdk/rispari/server/im-scheduler              提交:   0  MR:  1  Commit评论:  0  MR评论:  0 
+      MR记录（按时间倒序）：
+        1. MR#257 Feature/common 1210（解冲突 master）
+           时间: 2026-12-17T08:22:22.369Z
+           状态: merged
+           链接: http://lf.git.oa.mt/msdk/rispari/server/im-scheduler/-/merge_requests/257
+
+用户: kurokyma
+  识别: kurokyma@moonton.com
+  出现过的名字: kurokyma
+  总提交    : 1 次
+  总新增/删除: +171 / -149
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 1
+  按项目分布:
+    • msdk/rispari/sdk/Docs                         提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:master (+171 / -149)
+      提交记录（按时间倒序）：
+        1. 7dde3b56  同步 Unity 桥接脚本并修复安卓接口调用
+           时间: 2026-12-17T19:15:02.000+08:00
+           链接: http://lf.git.oa.mt/msdk/rispari/sdk/Docs/-/commit/7dde3b563e2f2a072dd1c5585448546c1ac3dc3d
+           分支: master
+
+用户: kaisun@moonton.com
+  识别: kaisun@moonton.com
+  出现过的名字: kaisun@moonton.com
+  总提交    : 1 次
+  总新增/删除: +73 / -30
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 1
+  按项目分布:
+    • publish_platform/atlas                        提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:origin/codex/bi-cn-attribution (+73 / -30)
+      提交记录（按时间倒序）：
+        1. 85a3d51f  自归因文档补齐
+           时间: 2026-12-17T20:09:49.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/atlas/-/commit/85a3d51f74c38f8daa86a4b535829325ab0c2471
+           分支: origin/codex/bi-cn-attribution
+
+用户: nelsonliu
+  识别: nelsonliu@moonton.com
+  出现过的名字: nelsonliu
+  总提交    : 1 次
+  总新增/删除: +6,327 / -402
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 1
+  按项目分布:
+    • publish_platform/web/theta                    提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:codex/prompt-polish-reliability-20261210, main (+6,327 / -402)
+      提交记录（按时间倒序）：
+        1. cdb658d2  Merge main into codex/prompt-polish-reliability-20261210
+           时间: 2026-12-17T17:31:15.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/theta/-/commit/cdb658d2a27caa2f03f12243d502a19d54974817
+           分支: codex/prompt-polish-reliability-20261210, main
+
+用户: jiangcheng
+  识别: chengjiang@moonton.com
+  出现过的名字: jiangcheng
+  总提交    : 1 次
+  总新增/删除: +0 / -0
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 1
+  按项目分布:
+    • publish_platform/web/gams_ad_in               提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:2.3.0_7192107228 
+      提交记录（按时间倒序）：
+        1. ac68cb4c  Merge remote-tracking branch 'origin/main' into 2.3.0_7192107228
+           时间: 2026-12-17T15:52:59.000+08:00
+           链接: http://lf.git.oa.mt/publish_platform/web/gams_ad_in/-/commit/ac68cb4cdfd92079ad6afecbd47b10fe5b1291df
+           分支: 2.3.0_7192107228
+
+用户: kedoury
+  识别: 70516964+kedoury@users.noreply.github.com
+  出现过的名字: kedoury
+  总提交    : 1 次
+  总新增/删除: +2,567 / -282
+  Merge Requests: 0 个
+  Commit 评论  : 0 条
+  MR 评论      : 0 条
+  总活动量   : 1
+  按项目分布:
+    • publish_tools/nanana2                         提交:   1  MR:  0  Commit评论:  0  MR评论:  0 分支:codex/gpt-image-backup-recovery (+2,567 / -282)
+      提交记录（按时间倒序）：
+        1. 22087093  去黑
+           时间: 2026-12-17T17:45:25.000+08:00
+           链接: http://lf.git.oa.mt/publish_tools/nanana2/-/commit/220870932159631597203582e0e1fc234cc251c7
+           分支: codex/gpt-image-backup-recovery
+
+----------------------------------------------------------------------------------------------------
+共统计到 25 位活跃用户
